@@ -1,0 +1,435 @@
+id: bottleneck_pipeline
+namespace: company.bottleneck
+
+description: |
+  Pipeline ETL BottleNeck - Transformation et analyse des données vins.
+  Nettoyage, fusion ERP/CMS, calcul CA, classification premium/ordinaire.
+  Inclut tests de validation, planification mensuelle et gestion des erreurs.
+
+inputs:
+  - id: erp_file
+    type: FILE
+    description: Fichier ERP (erp.xlsx)
+
+  - id: liaison_file
+    type: FILE
+    description: Fichier Liaison (liaison.xlsx)
+
+  - id: web_file
+    type: FILE
+    description: Fichier Web (web.xlsx)
+
+tasks:
+  # ============================================================
+  # TÂCHE 0 : Conversion Excel -> CSV
+  # ============================================================
+  - id: t0_convert_xlsx_to_csv
+    type: io.kestra.plugin.scripts.python.Script
+    containerImage: python:3.11-slim
+    retry:
+      type: constant
+      maxAttempt: 3
+      interval: PT30S
+    inputFiles:
+      erp.xlsx: "{{ inputs.erp_file }}"
+      liaison.xlsx: "{{ inputs.liaison_file }}"
+      web.xlsx: "{{ inputs.web_file }}"
+    beforeCommands:
+      - pip install pandas openpyxl
+    outputFiles:
+      - erp.csv
+      - liaison.csv
+      - web.csv
+    script: |
+      import pandas as pd
+
+      erp = pd.read_excel("erp.xlsx")
+      liaison = pd.read_excel("liaison.xlsx")
+      web = pd.read_excel("web.xlsx")
+
+      erp.to_csv("erp.csv", index=False)
+      liaison.to_csv("liaison.csv", index=False)
+      web.to_csv("web.csv", index=False)
+
+      print(f"ERP: {erp.shape}")
+      print(f"Liaison: {liaison.shape}")
+      print(f"Web: {web.shape}")
+
+  # ============================================================
+  # TÂCHE 1 : Nettoyage ERP - Dédoublonnage
+  # ============================================================
+  - id: t1_nettoyage_erp
+    type: io.kestra.plugin.jdbc.duckdb.Queries
+    url: 'jdbc:duckdb:'
+    retry:
+      type: constant
+      maxAttempt: 3
+      interval: PT30S
+    inputFiles:
+      erp.csv: "{{ outputs.t0_convert_xlsx_to_csv.outputFiles['erp.csv'] }}"
+    sql: |
+      CREATE TABLE erp_raw AS 
+      SELECT * FROM read_csv_auto('{{ workingDir }}/erp.csv', header=True);
+
+      CREATE TABLE erp_clean AS
+      SELECT DISTINCT ON (product_id) *
+      FROM erp_raw
+      ORDER BY product_id;
+
+      COPY (SELECT * FROM erp_clean) TO '{{ outputFiles.erp_clean }}' (HEADER, DELIMITER ',');
+    outputFiles:
+      - erp_clean
+
+  # ============================================================
+  # TEST T1 : Validation nettoyage ERP
+  # ============================================================
+  - id: test_t1_erp
+    type: io.kestra.plugin.jdbc.duckdb.Queries
+    url: 'jdbc:duckdb:'
+    inputFiles:
+      erp_clean.csv: "{{ outputs.t1_nettoyage_erp.outputFiles.erp_clean }}"
+    sql: |
+      CREATE TABLE erp_clean AS 
+      SELECT * FROM read_csv_auto('{{ workingDir }}/erp_clean.csv', header=True);
+
+      SELECT CASE 
+        WHEN COUNT(*) = 825 THEN 'PASS: ERP contient 825 lignes'
+        ELSE 'FAIL: ERP contient ' || CAST(COUNT(*) AS VARCHAR) || ' lignes au lieu de 825'
+      END AS test_nb_lignes
+      FROM erp_clean;
+
+      SELECT CASE 
+        WHEN COUNT(*) = COUNT(DISTINCT product_id) THEN 'PASS: Aucun doublon sur product_id'
+        ELSE 'FAIL: ' || CAST(COUNT(*) - COUNT(DISTINCT product_id) AS VARCHAR) || ' doublons detectes'
+      END AS test_doublons
+      FROM erp_clean;
+
+      SELECT CASE 
+        WHEN SUM(CASE WHEN product_id IS NULL THEN 1 ELSE 0 END) = 0 THEN 'PASS: Aucune valeur manquante sur product_id'
+        ELSE 'FAIL: Valeurs manquantes detectees sur product_id'
+      END AS test_nan
+      FROM erp_clean;
+    store: true
+
+  # ============================================================
+  # TÂCHE 2 : Nettoyage WEB - Suppression NaN + Dédoublonnage
+  # ============================================================
+  - id: t2_nettoyage_web
+    type: io.kestra.plugin.jdbc.duckdb.Queries
+    url: 'jdbc:duckdb:'
+    retry:
+      type: constant
+      maxAttempt: 3
+      interval: PT30S
+    inputFiles:
+      web.csv: "{{ outputs.t0_convert_xlsx_to_csv.outputFiles['web.csv'] }}"
+    sql: |
+      CREATE TABLE web_raw AS 
+      SELECT * FROM read_csv_auto('{{ workingDir }}/web.csv', header=True);
+
+      CREATE TABLE web_no_null AS
+      SELECT * FROM web_raw
+      WHERE sku IS NOT NULL AND sku != '';
+
+      CREATE TABLE web_clean AS
+      SELECT DISTINCT ON (sku) *
+      FROM web_no_null
+      ORDER BY sku;
+
+      COPY (SELECT * FROM web_clean) TO '{{ outputFiles.web_clean }}' (HEADER, DELIMITER ',');
+    outputFiles:
+      - web_clean
+
+  # ============================================================
+  # TEST T2 : Validation nettoyage WEB
+  # ============================================================
+  - id: test_t2_web
+    type: io.kestra.plugin.jdbc.duckdb.Queries
+    url: 'jdbc:duckdb:'
+    inputFiles:
+      web_clean.csv: "{{ outputs.t2_nettoyage_web.outputFiles.web_clean }}"
+    sql: |
+      CREATE TABLE web_clean AS 
+      SELECT * FROM read_csv_auto('{{ workingDir }}/web_clean.csv', header=True);
+
+      SELECT CASE 
+        WHEN COUNT(*) = 714 THEN 'PASS: WEB contient 714 lignes'
+        ELSE 'FAIL: WEB contient ' || CAST(COUNT(*) AS VARCHAR) || ' lignes au lieu de 714'
+      END AS test_nb_lignes
+      FROM web_clean;
+
+      SELECT CASE 
+        WHEN COUNT(*) = COUNT(DISTINCT sku) THEN 'PASS: Aucun doublon sur sku'
+        ELSE 'FAIL: ' || CAST(COUNT(*) - COUNT(DISTINCT sku) AS VARCHAR) || ' doublons detectes'
+      END AS test_doublons
+      FROM web_clean;
+
+      SELECT CASE 
+        WHEN SUM(CASE WHEN sku IS NULL OR sku = '' THEN 1 ELSE 0 END) = 0 THEN 'PASS: Aucune valeur manquante sur sku'
+        ELSE 'FAIL: Valeurs manquantes detectees sur sku'
+      END AS test_nan
+      FROM web_clean;
+    store: true
+
+  # ============================================================
+  # TÂCHE 3 : Jointure ERP + LIAISON + WEB
+  # ============================================================
+  - id: t3_fusion
+    type: io.kestra.plugin.jdbc.duckdb.Queries
+    url: 'jdbc:duckdb:'
+    retry:
+      type: constant
+      maxAttempt: 3
+      interval: PT30S
+    inputFiles:
+      erp_clean.csv: "{{ outputs.t1_nettoyage_erp.outputFiles.erp_clean }}"
+      liaison.csv: "{{ outputs.t0_convert_xlsx_to_csv.outputFiles['liaison.csv'] }}"
+      web_clean.csv: "{{ outputs.t2_nettoyage_web.outputFiles.web_clean }}"
+    sql: |
+      CREATE TABLE erp_clean AS
+      SELECT * FROM read_csv_auto('{{ workingDir }}/erp_clean.csv', header=True);
+
+      CREATE TABLE liaison AS
+      SELECT * FROM read_csv_auto('{{ workingDir }}/liaison.csv', header=True);
+
+      CREATE TABLE web_clean AS
+      SELECT * FROM read_csv_auto('{{ workingDir }}/web_clean.csv', header=True);
+
+      CREATE TABLE merged AS
+      SELECT 
+        e.product_id,
+        e.price,
+        e.onsale_web,
+        e.stock_quantity,
+        e.stock_status,
+        w.post_title AS product_name,
+        w.sku AS id_web,
+        w.total_sales
+      FROM erp_clean e
+      INNER JOIN liaison l ON e.product_id = l.product_id
+      INNER JOIN web_clean w ON CAST(l.id_web AS VARCHAR) = CAST(w.sku AS VARCHAR)
+      WHERE l.id_web IS NOT NULL;
+
+      COPY (SELECT * FROM merged) TO '{{ outputFiles.merged }}' (HEADER, DELIMITER ',');
+    outputFiles:
+      - merged
+
+  # ============================================================
+  # TEST T3 : Validation jointure
+  # ============================================================
+  - id: test_t3_fusion
+    type: io.kestra.plugin.jdbc.duckdb.Queries
+    url: 'jdbc:duckdb:'
+    inputFiles:
+      merged.csv: "{{ outputs.t3_fusion.outputFiles.merged }}"
+    sql: |
+      CREATE TABLE merged AS 
+      SELECT * FROM read_csv_auto('{{ workingDir }}/merged.csv', header=True);
+
+      SELECT CASE 
+        WHEN COUNT(*) = 714 THEN 'PASS: Fusion contient 714 lignes'
+        ELSE 'FAIL: Fusion contient ' || CAST(COUNT(*) AS VARCHAR) || ' lignes au lieu de 714'
+      END AS test_nb_lignes
+      FROM merged;
+
+      SELECT CASE 
+        WHEN COUNT(*) = COUNT(DISTINCT product_id) THEN 'PASS: Aucun doublon apres jointure'
+        ELSE 'FAIL: Doublons detectes apres jointure'
+      END AS test_doublons
+      FROM merged;
+
+      SELECT CASE 
+        WHEN SUM(CASE WHEN product_id IS NULL OR id_web IS NULL OR price IS NULL THEN 1 ELSE 0 END) = 0 
+        THEN 'PASS: Aucune valeur manquante dans les colonnes cles'
+        ELSE 'FAIL: Valeurs manquantes dans les colonnes cles'
+      END AS test_coherence
+      FROM merged;
+    store: true
+
+  # ============================================================
+  # TÂCHE 4 : Calcul du CA par produit
+  # ============================================================
+  - id: t4_calcul_ca
+    type: io.kestra.plugin.jdbc.duckdb.Queries
+    url: 'jdbc:duckdb:'
+    retry:
+      type: constant
+      maxAttempt: 3
+      interval: PT30S
+    inputFiles:
+      merged.csv: "{{ outputs.t3_fusion.outputFiles.merged }}"
+    sql: |
+      CREATE TABLE merged AS
+      SELECT * FROM read_csv_auto('{{ workingDir }}/merged.csv', header=True);
+
+      CREATE TABLE ca_par_produit AS
+      SELECT 
+        product_id,
+        product_name,
+        price,
+        total_sales,
+        ROUND(price * total_sales, 2) AS chiffre_affaires
+      FROM merged;
+
+      COPY (SELECT * FROM ca_par_produit) TO '{{ outputFiles.ca_data }}' (HEADER, DELIMITER ',');
+    outputFiles:
+      - ca_data
+
+  # ============================================================
+  # TEST T4 : Validation du chiffre d'affaires
+  # ============================================================
+  - id: test_t4_ca
+    type: io.kestra.plugin.jdbc.duckdb.Queries
+    url: 'jdbc:duckdb:'
+    inputFiles:
+      ca_data.csv: "{{ outputs.t4_calcul_ca.outputFiles.ca_data }}"
+    sql: |
+      CREATE TABLE ca AS 
+      SELECT * FROM read_csv_auto('{{ workingDir }}/ca_data.csv', header=True);
+
+      SELECT CASE 
+        WHEN ROUND(SUM(chiffre_affaires), 2) = 65652.60 THEN 'PASS: CA total = 65652.60 euros'
+        ELSE 'FAIL: CA total = ' || CAST(ROUND(SUM(chiffre_affaires), 2) AS VARCHAR) || ' euros au lieu de 65652.60'
+      END AS test_ca_total
+      FROM ca;
+
+      SELECT CASE 
+        WHEN SUM(CASE WHEN chiffre_affaires IS NULL THEN 1 ELSE 0 END) = 0 THEN 'PASS: Aucun CA null'
+        ELSE 'FAIL: Des CA sont null'
+      END AS test_ca_null
+      FROM ca;
+
+      SELECT CASE 
+        WHEN COUNT(*) = 714 THEN 'PASS: 714 produits dans le rapport CA'
+        ELSE 'FAIL: ' || CAST(COUNT(*) AS VARCHAR) || ' produits au lieu de 714'
+      END AS test_nb_produits
+      FROM ca;
+    store: true
+
+  # ============================================================
+  # TÂCHE 5 : Classification Z-score + EXPORTS
+  # ============================================================
+  - id: t5_zscore_classification
+    type: io.kestra.plugin.scripts.python.Script
+    containerImage: python:3.11-slim
+    retry:
+      type: constant
+      maxAttempt: 3
+      interval: PT30S
+    inputFiles:
+      ca_data.csv: "{{ outputs.t4_calcul_ca.outputFiles.ca_data }}"
+    beforeCommands:
+      - pip install pandas scipy openpyxl
+    outputFiles:
+      - vins_premium.csv
+      - vins_ordinaires.csv
+      - rapport_ca.xlsx
+    script: |
+      import pandas as pd
+      from scipy import stats
+
+      df = pd.read_csv("ca_data.csv")
+      
+      df['z_score'] = stats.zscore(df['price'])
+      
+      df['classification'] = df['z_score'].apply(
+          lambda x: 'premium' if x > 2 else 'ordinaire'
+      )
+      
+      vins_premium = df[df['classification'] == 'premium']
+      vins_ordinaires = df[df['classification'] == 'ordinaire']
+      
+      ca_total = df['chiffre_affaires'].sum()
+      
+      with pd.ExcelWriter("rapport_ca.xlsx", engine='openpyxl') as writer:
+          df[['product_id', 'product_name', 'price', 'total_sales', 'chiffre_affaires']].to_excel(
+              writer, sheet_name='CA_par_produit', index=False
+          )
+          pd.DataFrame({
+              'Indicateur': ['Chiffre affaires total'],
+              'Valeur (euros)': [round(ca_total, 2)]
+          }).to_excel(writer, sheet_name='CA_total', index=False)
+      
+      vins_premium.to_csv("vins_premium.csv", index=False)
+      vins_ordinaires.to_csv("vins_ordinaires.csv", index=False)
+      
+      print(f"CA total : {round(ca_total, 2)} euros")
+      print(f"Nombre de vins premium : {len(vins_premium)}")
+      print(f"Nombre de vins ordinaires : {len(vins_ordinaires)}")
+
+  # ============================================================
+  # TEST T5 : Validation Z-score et classification
+  # ============================================================
+  - id: test_t5_zscore
+    type: io.kestra.plugin.scripts.python.Script
+    containerImage: python:3.11-slim
+    inputFiles:
+      vins_premium.csv: "{{ outputs.t5_zscore_classification.outputFiles['vins_premium.csv'] }}"
+      vins_ordinaires.csv: "{{ outputs.t5_zscore_classification.outputFiles['vins_ordinaires.csv'] }}"
+    beforeCommands:
+      - pip install pandas
+    script: |
+      import pandas as pd
+      import sys
+
+      premium = pd.read_csv("vins_premium.csv")
+      ordinaires = pd.read_csv("vins_ordinaires.csv")
+
+      tests_passed = True
+
+      if len(premium) == 30:
+          print("PASS: 30 vins premium detectes")
+      else:
+          print(f"FAIL: {len(premium)} vins premium au lieu de 30")
+          tests_passed = False
+
+      if len(ordinaires) == 684:
+          print("PASS: 684 vins ordinaires detectes")
+      else:
+          print(f"FAIL: {len(ordinaires)} vins ordinaires au lieu de 684")
+          tests_passed = False
+
+      total = len(premium) + len(ordinaires)
+      if total == 714:
+          print(f"PASS: Total premium + ordinaires = 714")
+      else:
+          print(f"FAIL: Total = {total} au lieu de 714")
+          tests_passed = False
+
+      if premium['z_score'].min() > 2:
+          print(f"PASS: Tous les z-scores premium > 2 (min = {round(premium['z_score'].min(), 4)})")
+      else:
+          print(f"FAIL: z-score minimum premium = {premium['z_score'].min()}")
+          tests_passed = False
+
+      if ordinaires['z_score'].max() <= 2:
+          print(f"PASS: Tous les z-scores ordinaires <= 2 (max = {round(ordinaires['z_score'].max(), 4)})")
+      else:
+          print(f"FAIL: z-score maximum ordinaires = {ordinaires['z_score'].max()}")
+          tests_passed = False
+
+      if not tests_passed:
+          sys.exit(1)
+
+      print("\nTous les tests Z-score sont passes avec succes!")
+
+# ============================================================
+# PLANIFICATION : Execution le 15 de chaque mois a 9h
+# ============================================================
+triggers:
+  - id: monthly_schedule
+    type: io.kestra.plugin.core.trigger.Schedule
+    cron: "0 9 15 * *"
+    description: "Execution automatique le 15 de chaque mois a 9h"
+
+# ============================================================
+# GESTION DES ERREURS
+# ============================================================
+errors:
+  - id: error_notification
+    type: io.kestra.plugin.core.log.Log
+    message: |
+      ALERTE - Le pipeline BottleNeck a echoue !
+      Execution ID: {{ execution.id }}
+      Date: {{ execution.startDate }}
+      Veuillez verifier les logs pour identifier la tache en erreur.

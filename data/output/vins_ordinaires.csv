@@ -1,0 +1,685 @@
+product_id,product_name,price,total_sales,chiffre_affaires,z_score,classification
+3847,Pierre Jean Villa Saint-Joseph Préface 2018,24.2,6.0,145.2,-0.29841043650313176,ordinaire
+3849,Pierre Jean Villa Saint-Joseph Rouge Tildé 2017,34.3,0.0,0.0,0.06501601069574078,ordinaire
+3850,Pierre Jean Villa Crozes-Hermitage Accroche Coeur 2018,20.8,0.0,0.0,-0.42075201278790075,ordinaire
+4032,Pierre Jean Villa IGP Collines Rhodaniennes Gamine 2018,14.1,3.0,42.3,-0.6618368837020043,ordinaire
+4039,Pierre Jean Villa Côte Rôtie Carmina 2017,46.0,0.0,0.0,0.4860149643815636,ordinaire
+4040,Pierre Jean Villa Saint-Joseph Saut De l'Ange 2018,34.3,0.0,0.0,0.06501601069574078,ordinaire
+4041,Pierre Gaillard Condrieu 2018,32.7,0.0,0.0,0.007443504208790866,ordinaire
+4042,Pierre Gaillard Cornas 2017,31.2,7.0,218.4,-0.046530720622725,ordinaire
+4043,Pierre Gaillard Côte Rôtie Esprit de Blonde 2017,60.0,3.0,180.0,0.9897743961423772,ordinaire
+4045,Pierre Gaillard Côte Rôtie 2018,42.6,14.0,596.4,0.36367338809679467,ordinaire
+4046,Pierre Gaillard Côte Rôtie Rose Pourpre 2017,80.0,6.0,480.0,1.7094307272292537,ordinaire
+4047,Pierre Gaillard Côtes-du-Rhône Blanc Les Gendrines 2018,18.3,0.0,0.0,-0.5107090541737603,ordinaire
+4048,Pierre Gaillard Saint-Joseph Rouge Clos de Cuminaille 2018,22.8,7.0,159.6,-0.34878637967921305,ordinaire
+4049,Pierre Gaillard Saint-Joseph Rouge 2018,19.3,1.0,19.3,-0.47472623761941646,ordinaire
+4050,Pierre Gaillard Saint-Joseph Blanc 2019,21.8,6.0,130.8,-0.3847691962335569,ordinaire
+4051,Jeanne Gaillard IGP Collines Rhodaniennes Syrah Terre de Mandrin 2018,7.7,6.0,46.2,-0.8921269096498049,ordinaire
+4052,Clos du Mont-Olivet Châteauneuf-du-Pape Blanc 2019,33.7,6.0,202.2,0.04342632076313469,ordinaire
+4053,Clos du Mont-Olivet Châteauneuf-du-Pape 2012,44.3,23.0,1018.9,0.424844176239179,ordinaire
+4054,Clos du Mont-Olivet Châteauneuf-du-Pape Cuvée du Papet 2018,71.6,10.0,716.0,1.4071750681727653,ordinaire
+4056,Clos du Mont-Olivet Côtes-du-Rhône Vieilles Vignes 2018,12.7,10.0,127.0,-0.7122128268780857,ordinaire
+4057,Mourgues du Grès Costières de Nîmes Galets Dorés 2019,8.7,18.0,156.6,-0.856144093095461,ordinaire
+4058,Mourgues du Grès Costières de Nîmes Galets Rouges 2019,8.7,11.0,95.7,-0.856144093095461,ordinaire
+4059,Mourgues du Grès Costières de Nîmes Galets Rosés 2019,8.7,7.0,60.9,-0.856144093095461,ordinaire
+4060,Mourgues du Grès Costières de Nîmes Terre d'Argence 2017,11.9,9.0,107.1,-0.7409990801215608,ordinaire
+4062,Mourgues du Grès IGP Pont du Gard Terre d'Argence 2018,11.9,3.0,35.7,-0.7409990801215608,ordinaire
+4063,Mourgues du Grès Costières de Nîmes Terre de Feu 2017,14.5,3.0,43.5,-0.6474437570802668,ordinaire
+4064,Oratoire Saint Martin Cairanne Rouge Réserve des Seigneurs 2017,14.4,3.0,43.2,-0.6510420387357013,ordinaire
+4065,Oratoire Saint Martin Cairanne Rouge Les Douyes 2016,19.5,0.0,0.0,-0.46752967430854775,ordinaire
+4066,Oratoire Saint Martin Cairanne Rouge Haut Coustias 2016,20.8,20.0,416.0,-0.42075201278790075,ordinaire
+4067,Gilles Robin Crozes-Hermitage Rouge Albéric 2017,22.0,19.0,418.0,-0.37757263292268817,ordinaire
+4068,Gilles Robin Crozes-Hermitage Rouge Papillon 2019,16.6,2.0,33.2,-0.5718798423161447,ordinaire
+4069,Gilles Robin Hermitage Rouge 2012,60.0,0.0,0.0,0.9897743961423772,ordinaire
+4070,Gilles Robin Crozes-Hermitage Blanc Les Marelles 2018,23.4,7.0,163.8,-0.3271966897466069,ordinaire
+4071,Château de Vaudieu Châteauneuf-du-Pape Rouge 2015,33.2,19.0,630.8,0.025434912485962777,ordinaire
+4072,Château de Vaudieu Châteauneuf-du-Pape Blanc 2015,32.0,1.0,32.0,-0.017744467379249913,ordinaire
+4073,Château de Vaudieu Châteauneuf-du-Pape L'Avenue 2015,77.8,0.0,0.0,1.6302685308096971,ordinaire
+4074,Domaine de la Jérôme Côtes du Rhône Village 201,12.7,4.0,50.8,-0.7122128268780857,ordinaire
+4075,Plateau des Chênes Lirac 2015,14.7,0.0,0.0,-0.6402471937693981,ordinaire
+4076,Plateau des Chênes Lirac 2016,14.05,4.0,56.2,-0.6636360245297216,ordinaire
+4077,Domaine des Bosquets Gigondas 2016,22.9,0.0,0.0,-0.34518809802377876,ordinaire
+4078,Domaine des Bosquets Gigondas La Colline 2015,44.0,10.0,440.0,0.41404933127287596,ordinaire
+4079,Le Vieux Donjon Châteauneuf-du-Pape 2013,37.0,0.0,0.0,0.1621696153924692,ordinaire
+4081,Le Vieux Donjon Châteauneuf-du-Pape 2016,39.0,4.0,156.0,0.23413524850115686,ordinaire
+4083,"Rimauresq Côtes de Provence Blanc Cru Classé ""R"" 2019",17.0,0.0,0.0,-0.5574867156944073,ordinaire
+4084,"Rimauresq Côtes de Provence Rouge Cru Classé ""R"" 2017",23.2,0.0,0.0,-0.3343932530574756,ordinaire
+4085,Rimauresq Côtes de Provence Rouge Cru Classé 2017,19.0,7.0,133.0,-0.48552108258571963,ordinaire
+4086,Rimauresq Côtes de Provence Blanc Cru Classé 2019,16.4,4.0,65.6,-0.5790764056270137,ordinaire
+4087,Rimauresq Côtes de Provence Cru Classé Rosé 2019,14.4,18.0,259.2,-0.6510420387357013,ordinaire
+4094,Paul Ginglinger Gewurztraminer Wahlenbourg 2017,13.7,0.0,0.0,-0.676230010323742,ordinaire
+4095,Paul Ginglinger Muscat Caroline 2018,12.6,4.0,50.4,-0.71581110853352,ordinaire
+4096,Paul Ginglinger Pinot Gris Grand Cru Eichberg 2015,22.8,0.0,0.0,-0.34878637967921305,ordinaire
+4097,Paul Ginglinger Pinot Gris Les Prelats 2018,12.8,1.0,12.8,-0.7086145452226513,ordinaire
+4098,Paul Ginglinger Pinot Noir Les Rocailles 2016,22.1,1.0,22.1,-0.3739743512672537,ordinaire
+4099,Paul Ginglinger Riesling Drei Exa 2018,12.8,0.0,0.0,-0.7086145452226513,ordinaire
+4100,Emile Boeckel Gewurztraminer Grand Cru Zotzenberg 2016,15.8,0.0,0.0,-0.6006660955596198,ordinaire
+4101,Emile Boeckel Pinot Gris Grand Cru Zotzenberg 2016,15.8,0.0,0.0,-0.6006660955596198,ordinaire
+4102,Emile Boeckel Sylvaner Grand Cru Zotzenberg 2017,16.3,1.0,16.3,-0.582674687282448,ordinaire
+4103,Emile Boeckel Riesling Grand Cru Wiebelsberg 2016,16.3,12.0,195.6,-0.582674687282448,ordinaire
+4104,Emile Boeckel Riesling Brandluft 2018,9.7,12.0,116.4,-0.8201612765411173,ordinaire
+4105,Emile Boeckel Sylvaner Vieilles Vignes 2019,6.8,5.0,34.0,-0.9245114445487143,ordinaire
+4106,Emile Boeckel Pinot Noir Barriques Oberpfoeller 2018,12.6,6.0,75.6,-0.71581110853352,ordinaire
+4107,Emile Boeckel Pinot Noir Terres Rouges 2016,35.0,0.0,0.0,0.09020398228378156,ordinaire
+4108,Zind-Humbrecht Riesling Herrenweg de Turckheim 2017,31.7,2.0,63.4,-0.028539312345553087,ordinaire
+4130,Zind-Humbrecht Pinot Gris Roche Calcaire 2017,23.0,0.0,0.0,-0.34158981636834435,ordinaire
+4137,Zind-Humbrecht Muscat Grand Cru Goldert 2015,29.8,0.0,0.0,-0.0969066637988063,ordinaire
+4138,Zind-Humbrecht Zind 2017,25.7,6.0,154.2,-0.24443621167161603,ordinaire
+4139,Zind-Humbrecht Gewurztraminer Grand Cru Rangen De Thann Clos Saint-Urbain 2013,77.4,0.0,0.0,1.61587540418796,ordinaire
+4141,Champagne Gosset Grande Réserve,39.0,40.0,1560.0,0.23413524850115686,ordinaire
+4142,Champagne Gosset Grand Millésime 2006,53.0,30.0,1590.0,0.7378946802619704,ordinaire
+4144,Champagne Gosset Grand Rosé,49.0,7.0,343.0,0.5939634140445951,ordinaire
+4146,Champagne Mailly Grand Cru Brut Réserve,29.5,0.0,0.0,-0.10770150876510948,ordinaire
+4147,Champagne Mailly Grand Cru Extra Brut Millésimé 2012,33.0,3.0,99.0,0.018238349175093913,ordinaire
+4148,Champagne Mailly Grand Cru Brut Rosé,37.5,0.0,0.0,0.18016102366964112,ordinaire
+4149,Champagne Mailly Grand Cru Intemporelle Rosé 2009,69.0,0.0,0.0,1.3136197451314715,ordinaire
+4150,Champagne Mailly Grand Cru Intemporelle 2010,59.0,1.0,59.0,0.9537915795880334,ordinaire
+4151,Elian Daros Côtes du Marmandais Abouriou 2016,13.7,12.0,164.4,-0.676230010323742,ordinaire
+4152,Elian Daros Côtes du Marmandais Chante Coucou 2016,19.2,7.0,134.4,-0.4783245192748509,ordinaire
+4153,Elian Daros Côtes du Marmandais Clos Baquey 2015,29.0,36.0,1044.0,-0.1256929170422814,ordinaire
+4154,Elian Daros Côtes du Marmandais Le Vin Est Une Fête 2017,9.8,18.0,176.4,-0.8165629948856828,ordinaire
+4155,Elian Daros Côtes du Marmandais Le Vignoble d'Elian 2016,14.5,3.0,43.5,-0.6474437570802668,ordinaire
+4156,Elian Daros Côtes du Marmandais Coucou Blanc 2016,20.35,6.0,122.1,-0.43694428023735543,ordinaire
+4157,Planeta Sicilia Alastro 2017,12.0,0.0,0.0,-0.7374007984661264,ordinaire
+4158,Planeta Sicilia Etna Rosso 2018,18.5,0.0,0.0,-0.5035124908628915,ordinaire
+4159,Planeta Sicilia La Segreta Bianco 2017,9.3,3.0,27.9,-0.8345544031628547,ordinaire
+4160,Planeta Sicilia La Segreta Rosso 2017,9.3,7.0,65.1,-0.8345544031628547,ordinaire
+4161,Planeta Sicilia Plumbago 2017,11.6,0.0,0.0,-0.7517939250878639,ordinaire
+4162,Domino Romano Ribera Del Duero Camino Romano 2016,14.3,1.0,14.3,-0.6546403203911356,ordinaire
+4163,Parés Baltà Penedès Calcari 2018,10.8,3.0,32.4,-0.780580178331339,ordinaire
+4164,Parés Baltà Penedès Mas Petit 2015,7.6,20.0,152.0,-0.8957251913052392,ordinaire
+4165,Parés Baltà Penedès Indigena 2017,12.0,3.0,36.0,-0.7374007984661264,ordinaire
+4166,Ollieux Romanis Corbières Boutenac Atal Sia 2017,20.5,6.0,123.0,-0.43154685775420387,ordinaire
+4167,Ollieux Romanis Corbières Rouge Cuvée Prestige 2017,14.3,3.0,42.9,-0.6546403203911356,ordinaire
+4168,Ollieux Romanis Corbières Blanc Cuvée Prestige 2018,18.2,12.0,218.4,-0.5143073358291947,ordinaire
+4170,Ollieux Romanis Corbières Classique 2018,9.0,4.0,36.0,-0.8453492481291579,ordinaire
+4171,Le Hameau Des Ollieux Monsieur Pinot 2017,7.8,1.0,7.8,-0.8885286279943705,ordinaire
+4172,Maurel Pays d'Oc Chardonnay 2019,5.7,43.0,245.1,-0.9640925427584925,ordinaire
+4173,Maurel Pays d'Oc Chenin-Colombard 2019,5.7,13.0,74.1,-0.9640925427584925,ordinaire
+4174,Maurel Cabardès Tradition 2017,5.7,6.0,34.2,-0.9640925427584925,ordinaire
+4176,Domaine de l'Hortus Pic Saint-Loup La Bergerie Rouge 2018,13.5,9.0,121.5,-0.6834265736346107,ordinaire
+4177,Domaine de l'Hortus Val de Montferrand La Bergerie Blanc 2018,13.5,0.0,0.0,-0.6834265736346107,ordinaire
+4178,Domaine de l'Hortus Pic Saint-Loup La Bergerie Rosé 2019,11.5,17.0,195.5,-0.7553922067432983,ordinaire
+4179,Domaine de l'Hortus Pic Saint-Loup La Grande Cuvée 2018,24.0,7.0,168.0,-0.3056069998140005,ordinaire
+4180,Domaine de l'Hortus Val de Montferrand La Grande Cuvée Blanc 2018,24.0,0.0,0.0,-0.3056069998140005,ordinaire
+4181,Borie La Vitarèle Saint-Chinian Les Terres Blanches 2019,11.9,9.0,107.1,-0.7409990801215608,ordinaire
+4182,Borie La Vitarèle Saint-Chinian Les Schistes 2017,16.7,3.0,50.1,-0.5682815606607104,ordinaire
+4183,Borie La Vitarèle Saint-Chinian Les Crès 2016,21.4,0.0,0.0,-0.3991623228552945,ordinaire
+4186,Le Pas de l'Escalette Terrasses du Larzac Les Clapas Rouge 2018,16.6,1.0,16.6,-0.5718798423161447,ordinaire
+4187,Le Pas de l'Escalette Languedoc Les Petits Pas 2019,13.3,42.0,558.6,-0.6906231369454794,ordinaire
+4188,Château de La Liquière Languedoc Blanc Les Amandiers 2019,9.5,8.0,76.0,-0.827357839851986,ordinaire
+4190,Le Pas de l'Escalette Coteaux du Languedoc Ze Rozé 2019,12.1,5.0,60.5,-0.733802516810692,ordinaire
+4191,Château de La Liquière Faugères Les Amandiers Rouge 2019,9.3,12.0,111.6,-0.8345544031628547,ordinaire
+4192,Château de La Liquière Faugères Cistus Rouge 2017,17.8,5.0,89.0,-0.5287004624509322,ordinaire
+4193,Château de La Liquière Faugères Cistus Blanc 2019,13.5,8.0,108.0,-0.6834265736346107,ordinaire
+4194,Château de La Liquière Faugères 2017,10.8,9.0,97.2,-0.780580178331339,ordinaire
+4196,Château de La Liquière Faugères Tucade 2015,27.2,2.0,54.4,-0.1904619868401003,ordinaire
+4197,Château de La Liquière Faugères Les Amandiers Rosé 2019,9.4,8.0,75.2,-0.8309561215074204,ordinaire
+4198,Moulin de Gassac IGP Pays d'Hérault Guilhem Rouge 2019,5.8,0.0,0.0,-0.9604942611030581,ordinaire
+4200,Moulin de Gassac IGP Pays d'Hérault Guilhem Rosé 2019,5.8,46.0,266.8,-0.9604942611030581,ordinaire
+4201,Mas de Daumas Gassac IGP Saint-Guilhem-le-Désert 2018,38.0,0.0,0.0,0.19815243194681303,ordinaire
+4202,Mas de Daumas Gassac IGP Saint-Guilhem-le-Désert Blanc 2019,38.0,0.0,0.0,0.19815243194681303,ordinaire
+4203,Mas Laval IGP Pays d'Hérault Les Pampres Blancs 2018,9.9,6.0,59.4,-0.8129647132302485,ordinaire
+4204,Mas Laval IGP Pays d'Hérault Les Pampres Rouges 2017,11.3,3.0,33.9,-0.762588770054167,ordinaire
+4205,Mas Laval Terrasses du Larzac La Grande Cuvée 2016,23.0,12.0,276.0,-0.34158981636834435,ordinaire
+4207,Domaine Montrose Côtes de Thongue Rouge 2018,6.7,5.0,33.5,-0.9281097262041487,ordinaire
+4208,Domaine Montrose Côtes de Thongue Rosé 2019,7.6,16.0,121.6,-0.8957251913052392,ordinaire
+4210,Lucien Boillot Nuits-Saint-Georges 1er Cru Les Pruliers 2017,79.8,0.0,0.0,1.702234163918385,ordinaire
+4211,Lucien Boillot Pommard 2017,48.5,1.0,48.5,0.5759720057674232,ordinaire
+4212,Lucien Boillot Volnay 2017,39.8,2.0,79.6,0.2629215017446318,ordinaire
+4213,Lucien Boillot Volnay 1er Cru Les Angles 2017,58.8,0.0,0.0,0.9465950162771645,ordinaire
+4215,Marc Colin Et Fils Saint-Aubin Blanc Luce 2017,26.5,0.0,0.0,-0.21564995842814094,ordinaire
+4216,Domaine de l'Ecu Muscadet Classic 2018,13.4,1.0,13.4,-0.6870248552900451,ordinaire
+4217,Domaine de l'Ecu Muscadet Granite 2018,17.1,0.0,0.0,-0.5538884340389728,ordinaire
+4219,Domaine de l'Ecu Muscadet Orthogneiss 2014,16.7,1.0,16.7,-0.5682815606607104,ordinaire
+4220,Xavier Frissant Touraine Amboise Chenin Les Pierres 2018,11.6,12.0,139.2,-0.7517939250878639,ordinaire
+4221,Xavier Frissant Touraine Les Roses du Clos 2018,12.8,15.0,192.0,-0.7086145452226513,ordinaire
+4222,Xavier Frissant Touraine Amboise M de La Touche 2016,8.9,4.0,35.6,-0.8489475297845923,ordinaire
+4223,Xavier Frissant Touraine Sauvignon 2019,9.7,3.0,29.1,-0.8201612765411173,ordinaire
+4224,Pierre Martin Sancerre Chavignol Rouge 2017,17.2,2.0,34.4,-0.5502901523835385,ordinaire
+4225,Pierre Martin Sancerre Chavignol Blanc 2019,16.9,13.0,219.7,-0.5610849973498417,ordinaire
+4227,La Cotelleraie Saint-Nicolas-de-Bourgueil La Croisée 2018,12.6,6.0,75.6,-0.71581110853352,ordinaire
+4228,Domaine de Bellivière Jasnières Les Rosiers 2015,29.9,0.0,0.0,-0.093308382143372,ordinaire
+4229,Mérieau Touraine L'Arpent des Vaudons 2018,9.6,0.0,0.0,-0.8237595581965516,ordinaire
+4231,Argentine Mendoza Alamos Malbec 2018,11.1,1.0,11.1,-0.7697853333650359,ordinaire
+4232,Argentine Mendoza Alamos Chardonnay 2019,11.1,2.0,22.2,-0.7697853333650359,ordinaire
+4235,Maroc Graillot/Thaleb Tandem Syrah 2015,17.1,1.0,17.1,-0.5538884340389728,ordinaire
+4239,Domaine Augustin Collioure Blanc Adéodat 2019,28.0,0.0,0.0,-0.1616757335966252,ordinaire
+4240,Domaine Augustin Collioure Rouge Adéodat 2017,28.0,0.0,0.0,-0.1616757335966252,ordinaire
+4241,Parcé Frères IGP Côtes Catalanes Hommage à Fernand Blanc 2019,8.9,1.0,8.9,-0.8489475297845923,ordinaire
+4242,Parcé Frères Côtes du Roussillon Villages Zoé Rouge 2018,8.6,14.0,120.4,-0.8597423747508953,ordinaire
+4244,La Préceptorie Côtes du Roussillon Coume Marie 2018,13.5,5.0,67.5,-0.6834265736346107,ordinaire
+4245,Parcé Frères IGP Pays d'Oc Zoé Viognier 2019,8.9,1.0,8.9,-0.8489475297845923,ordinaire
+4246,Domaine Saint-Denis Mâcon Lugny 2017,15.3,7.0,107.1,-0.6186575038367917,ordinaire
+4248,Domaine Saint-Denis Mâcon Chardonnay 2017,14.8,12.0,177.6,-0.6366489121139637,ordinaire
+4250,Domaine Saint-Denis Bourgogne Rouge Clos de la Coque 2018,19.5,30.0,585.0,-0.46752967430854775,ordinaire
+4251,Domaine Saint-Denis Bourgogne Rouge Le Clos 2017,14.1,8.0,112.8,-0.6618368837020043,ordinaire
+4253,Domaine Huet Vouvray Le Clos du Bourg Moelleux Première Trie 2008,59.6,0.0,0.0,0.9753812695206397,ordinaire
+4254,Domaine Huet Vouvray Haut-Lieu Demi-Sec 2015,26.9,0.0,0.0,-0.20125683180640347,ordinaire
+4256,Domaine Huet Vouvray Haut-Lieu Sec 2017,24.4,0.0,0.0,-0.29121387319226305,ordinaire
+4257,Domaine Huet Vouvray Le Mont Moelleux 2015,31.7,0.0,0.0,-0.028539312345553087,ordinaire
+4258,Domaine Huet Vouvray Le Mont Sec 2017,32.1,5.0,160.5,-0.01414618572381548,ordinaire
+4260,Chermette Domaine du Vissoux Beaujolais Blanc Collonge 2017,12.2,2.0,24.4,-0.7302042351552577,ordinaire
+4261,Chermette Domaine du Vissoux Beaujolais Griottes 2018,9.9,1.0,9.9,-0.8129647132302485,ordinaire
+4262,Chermette Domaine du Vissoux Brouilly Pierreux 2018,15.8,3.0,47.4,-0.6006660955596198,ordinaire
+4263,Chermette Domaine du Vissoux Fleurie Poncié 2018,15.8,0.0,0.0,-0.6006660955596198,ordinaire
+4264,Chermette Domaine du Vissoux Moulin à Vent Les Trois Roches 2018,17.8,2.0,35.6,-0.5287004624509322,ordinaire
+4265,Domaine Bulliat Beaujolais Villages Bibine 2018,9.6,3.0,28.8,-0.8237595581965516,ordinaire
+4267,Domaine Bulliat Morgon Amphore Cou de Jus 2019,19.0,2.0,38.0,-0.48552108258571963,ordinaire
+4268,Domaine Bulliat Morgon Le Colombier 2019,15.2,1.0,15.2,-0.6222557854922262,ordinaire
+4269,Domaine Sérol Côte Roannaise Les Originelles 2019,10.2,0.0,0.0,-0.8021698682639453,ordinaire
+4270,Domaine Sérol Côte Roannaise Les Millerands 2018,15.5,4.0,62.0,-0.611460940525923,ordinaire
+4271,Domaine Sérol Côte Roannaise Perdrizière 2016,16.6,0.0,0.0,-0.5718798423161447,ordinaire
+4272,Domaine Sérol Côte Roannaise Rosé Cabochard 2016,9.2,1.0,9.2,-0.8381526848182892,ordinaire
+4274,Domaine Sérol Vin Mousseux Rosé Turbullent Méthode Ancestrale,12.9,0.0,0.0,-0.705016263567217,ordinaire
+4275,I Fabbri Chianti Classico Lamole 2017,14.9,12.0,178.8,-0.6330506304585294,ordinaire
+4276,I Fabbri Chianti Classico Terra Di Lamole 2015,17.6,0.0,0.0,-0.535897025761801,ordinaire
+4277,I Fabbri Chianti Classico Riserva 2015,24.8,3.0,74.4,-0.2768207465705254,ordinaire
+4280,Château de Cazeneuve Languedoc Blanc 2016,18.9,0.0,0.0,-0.4891193642411541,ordinaire
+4281,Château de Cazeneuve Val de Montferrand Rouge Caza Sorix 2019,11.6,0.0,0.0,-0.7517939250878639,ordinaire
+4283,Château de Cazeneuve Pic Saint-Loup Le Roc Des Mates 2017,27.0,4.0,108.0,-0.19765855015096903,ordinaire
+4285,Château de Cazeneuve Pic Saint-Loup Le Sang Du Calvaire 2017,41.0,8.0,328.0,0.3061008816098445,ordinaire
+4286,Domaine Hauvette Les Baux de Provence Amethyste 2017,69.8,10.0,698.0,1.3424059983749466,ordinaire
+4287,Domaine Hauvette Les Baux de Provence Cornaline 2014,38.6,1.0,38.6,0.21974212187941938,ordinaire
+4288,Domaine Hauvette IGP Alpilles Jaspe 2017,26.7,1.0,26.7,-0.2084533951172722,ordinaire
+4297,Domaine de La Tour Du Bon Bandol Blanc 2019,19.0,0.0,0.0,-0.48552108258571963,ordinaire
+4298,Domaine de La Tour Du Bon Bandol Rouge 2018,23.2,1.0,23.2,-0.3343932530574756,ordinaire
+4299,Domaine de La Tour Du Bon Bandol Rouge Saint Ferréol 2018,39.1,0.0,0.0,0.2377335301565913,ordinaire
+4300,Domaine de La Tour Du Bon Bandol Rouge En Sol 2017,44.0,1.0,44.0,0.41404933127287596,ordinaire
+4301,Domaine de La Tour Du Bon Bandol Rosé 2019,17.5,3.0,52.5,-0.5394953074172354,ordinaire
+4303,Rimauresq Côtes de Provence Rouge Cru Classé Quintessence 2015,30.0,0.0,0.0,-0.08971010048793757,ordinaire
+4304,Domaine de l'Idylle Savoie Cruet 2018,8.1,0.0,0.0,-0.8777337830280673,ordinaire
+4306,Domaine de l'Idylle Roussette de Savoie Anne de Chypre 2018,10.7,1.0,10.7,-0.7841784599867734,ordinaire
+4307,Domaine de l'Idylle Savoie Mondeuse Le Tithonien 2018,10.9,0.0,0.0,-0.7769818966759047,ordinaire
+4334,Champagne Gosset Grand Blanc de Blancs,49.0,96.0,4704.0,0.5939634140445951,ordinaire
+4336,Champagne Mailly Grand Cru Blanc de Pinot Noir,35.5,1.0,35.5,0.10819539056095347,ordinaire
+4337,Champagne Mailly Grand Cru Les Echansons 2007,83.0,0.0,0.0,1.8173791768922851,ordinaire
+4348,Champagne Egly-Ouriet Grand Cru Brut Tradition,59.0,0.0,0.0,0.9537915795880334,ordinaire
+4350,Champagne Egly-Ouriet Grand Cru Extra Brut V.P.,79.5,0.0,0.0,1.6914393189520818,ordinaire
+4353,Champagne Egly-Ouriet Grand Cru Brut Rosé,79.5,3.0,238.5,1.6914393189520818,ordinaire
+4356,Champagne Egly-Ouriet Premier Cru Les Vignes de Vrigny,51.6,12.0,619.2,0.6875187370858891,ordinaire
+4357,Champagne Larmandier-Bernier Latitude,39.0,0.0,0.0,0.23413524850115686,ordinaire
+4358,Champagne Larmandier-Bernier Grand Cru Vieilles Vignes du Levant 2008,77.0,0.0,0.0,1.6014822775662223,ordinaire
+4359,Champagne Larmandier-Bernier Grand Cru Les Chemins d'Avize 2011,85.6,1.0,85.6,1.910934499933579,ordinaire
+4364,Wemyss Malts Blended Malt Scotch Whisky The Hive,49.5,1.0,49.5,0.611954822321767,ordinaire
+4391,Wemyss Malts Blended Malt Scotch Whisky Peat Chimney,49.5,0.0,0.0,0.611954822321767,ordinaire
+4392,Wemyss Malts Blended Malt Scotch Whisky Spice King,49.5,0.0,0.0,0.611954822321767,ordinaire
+4393,Wemyss Malts Blended Malt Scotch Whisky Vanilla Burst,57.0,0.0,0.0,0.8818259464793458,ordinaire
+4394,Wemyss Malts Blended Malt Scotch Whisky Treacle Chest,59.8,0.0,0.0,0.9825778328315083,ordinaire
+4395,Wemyss Malts Blended Scotch Whisky Lord Elcho,27.5,0.0,0.0,-0.17966714187379712,ordinaire
+4396,Wemyss Malts Blended Malt Scotch Whisky The Hive 12 ans,62.0,0.0,0.0,1.0617400292510648,ordinaire
+4397,Wemyss Malts Blended Malt Scotch Whisky The Hive Batch Strength,59.0,0.0,0.0,0.9537915795880334,ordinaire
+4398,Wemyss Malts Blended Malt Scotch Whisky Peat Chimney Batch Strength,59.0,0.0,0.0,0.9537915795880334,ordinaire
+4399,Wemyss Malts Blended Malt Scotch Whisky Spice King Batch Strength,59.0,1.0,59.0,0.9537915795880334,ordinaire
+4400,Cognac Frapin 1270,44.0,0.0,0.0,0.41404933127287596,ordinaire
+4401,Cognac Frapin VSOP,62.5,1.0,62.5,1.0797314375282367,ordinaire
+4405,Cognac Frapin Château de Fontpinot XO 1/2,68.1,0.0,0.0,1.281235210232562,ordinaire
+4558,Domaine de Montcalmès Terrasses du Larzac Rouge 2017,28.1,3.0,84.3,-0.15807745194119077,ordinaire
+4564,Domaine Giudicelli Vin de France Eté Rouge 2018,21.7,19.0,412.3,-0.38836747788899134,ordinaire
+4566,Domaine de Montcalmès Coteaux du Languedoc Blanc 2017,28.5,0.0,0.0,-0.1436843253194533,ordinaire
+4573,Château de Meursault Beaune-Grèves Les Trois Journaux 1er Cru 2015,67.2,0.0,0.0,1.2488506753336528,ordinaire
+4596,Marc Colin Et Fils Chassagne-Montrachet Blanc Margot 2017,43.9,23.0,1009.7,0.41045104961744155,ordinaire
+4597,Marc Colin Et Fils Chassagne-Montrachet Blanc Les Vide-Bourses 1er Cru 2016,61.6,2.0,123.2,1.0473469026293274,ordinaire
+4598,Marc Colin Et Fils Saint-Aubin Blanc En Montceau 2017,41.8,1.0,41.8,0.33488713485331945,ordinaire
+4600,Marc Colin Et Fils Chassagne-Montrachet Rouge Vieilles Vignes 2017,26.5,0.0,0.0,-0.21564995842814094,ordinaire
+4601,Catherine et Claude Maréchal Bourgogne Aligoté 2018,16.1,4.0,64.4,-0.5898712505933167,ordinaire
+4602,Catherine et Claude Maréchal Chorey-Lès-Beaune 2017,31.5,7.0,220.5,-0.03573587565642183,ordinaire
+4603,Catherine et Claude Maréchal Ladoix Rouge Les Chaillots 2017,31.5,1.0,31.5,-0.03573587565642183,ordinaire
+4604,Catherine et Claude Maréchal Pommard La Chanière 2016,49.0,1.0,49.0,0.5939634140445951,ordinaire
+4605,Catherine et Claude Maréchal Savigny-Lès-Beaune Rouge 2016,32.2,0.0,0.0,-0.010547904068381046,ordinaire
+4606,Catherine et Claude Maréchal Volnay 2017,50.1,1.0,50.1,0.6335445122543734,ordinaire
+4607,François Bergeret Hautes Côtes de Beaune Vieilles Vignes Rondo 2017,13.4,0.0,0.0,-0.6870248552900451,ordinaire
+4609,François Bergeret Hautes Côtes de Beaune Rouge 2017,11.8,0.0,0.0,-0.7445973617769952,ordinaire
+4610,François Bergeret Hautes Côtes de Beaune Blanc 2018,13.1,0.0,0.0,-0.6978197002563482,ordinaire
+4611,Gilbert Picq Chablis Vosgros 1er Cru 2017,26.2,15.0,393.0,-0.22644480339444412,ordinaire
+4612,Gilbert Picq Chablis Vieilles Vignes 2017,20.6,10.0,206.0,-0.42794857609876946,ordinaire
+4613,Gilbert Picq Chablis 2017,16.9,9.0,152.1,-0.5610849973498417,ordinaire
+4614,Gilbert Picq Chablis En Vaudécorse 2017,19.0,11.0,209.0,-0.48552108258571963,ordinaire
+4615,Alphonse Mellot Sancerre Blanc La Moussière 2018,24.0,7.0,168.0,-0.3056069998140005,ordinaire
+4616,Alphonse Mellot Sancerre Rouge La Demoiselle 2015,57.0,0.0,0.0,0.8818259464793458,ordinaire
+4617,Alphonse Mellot Sancerre Rouge Génération XIX 2011,67.5,0.0,0.0,1.259645520299956,ordinaire
+4618,Alphonse Mellot Sancerre Rouge La Moussière 2014,30.6,0.0,0.0,-0.06812041055533122,ordinaire
+4619,Alphonse Mellot Sancerre Rouge En Grands Champs 2012,59.0,0.0,0.0,0.9537915795880334,ordinaire
+4620,Bernard Baudry Chinon Rouge Les Granges 2018,11.9,6.0,71.4,-0.7409990801215608,ordinaire
+4621,Bernard Baudry Chinon Rouge Les Grézeaux 2017,16.5,9.0,148.5,-0.5754781239715792,ordinaire
+4625,Marcel Windholtz Eau de Vie de Sureau,52.4,0.0,0.0,0.716304990329364,ordinaire
+4626,Marcel Windholtz Eau de Vie de Prunelle Sauvage,52.9,0.0,0.0,0.734296398606536,ordinaire
+4627,Marcel Windholtz Eau de Vie de Poire Williams Réserve Particulière,58.3,4.0,233.2,0.9286036079999925,ordinaire
+4628,Marcel Windholtz Eau de Vie de Marc de Muscat,39.6,0.0,0.0,0.2557249384337632,ordinaire
+4629,Marcel Windholtz Eau de Vie de Fraise,52.4,2.0,104.8,0.716304990329364,ordinaire
+4630,Marcel Windholtz Eau de Vie de Coing,62.4,4.0,249.6,1.0761331558728022,ordinaire
+4631,Marcel Windholtz Eau de Vie de Baie de Houx,76.8,0.0,0.0,1.5942857142553533,ordinaire
+4632,Marcel Windholtz Eau de Vie de Quetsch d'Alsace Réserve Particulière,50.0,0.0,0.0,0.629946230598939,ordinaire
+4633,Marcel Windholtz Eau de Vie de Mirabelle d'Alsace Réserve Particulière,52.4,3.0,157.2,0.716304990329364,ordinaire
+4634,Marcel Windholtz Eau de Vie de Marc de Gewurztraminer,41.0,0.0,0.0,0.3061008816098445,ordinaire
+4635,Marcel Windholtz Eau de Vie de Kirsch d'Alsace Réserve Particulière,62.4,0.0,0.0,1.0761331558728022,ordinaire
+4636,Marcel Windholtz Eau de Vie de Framboise d'Alsace,50.0,1.0,50.0,0.629946230598939,ordinaire
+4646,Bernard Baudry Chinon Rouge Le Clos Guillot 2017,21.5,1.0,21.5,-0.39556404119986005,ordinaire
+4647,Bernard Baudry Chinon Rouge La Croix Boissée 2017,28.5,8.0,228.0,-0.1436843253194533,ordinaire
+4648,Bernard Baudry Chinon Blanc La Croix Boissée 2018,24.3,2.0,48.6,-0.29481215484769735,ordinaire
+4649,Bernard Baudry Chinon Blanc 2018,16.5,1.0,16.5,-0.5754781239715792,ordinaire
+4650,Thierry Germain Saumur Blanc L'Insolite 2018,25.3,5.0,126.5,-0.25882933829335353,ordinaire
+4651,Thierry Germain Saumur Blanc Terres 2014,49.0,0.0,0.0,0.5939634140445951,ordinaire
+4653,Thierry Germain Saumur-Champigny Franc De Pied 2016,36.2,0.0,0.0,0.13338336214899424,ordinaire
+4654,Thierry Germain Saumur-Champigny La Marginale 2016,33.4,0.0,0.0,0.03263147579683139,ordinaire
+4655,Thierry Germain Saumur-Champigny Les Mémoires 2016,40.2,0.0,0.0,0.27731462836636955,ordinaire
+4656,Thierry Germain Saumur-Champigny Outre Terre 2013,43.0,0.0,0.0,0.37806651471853214,ordinaire
+4657,Thierry Germain Saumur-Champigny Outre Terre 2014,43.0,0.0,0.0,0.37806651471853214,ordinaire
+4658,Thierry Germain Saumur-Champigny Outre Terre 2016,48.8,0.0,0.0,0.5867668507337263,ordinaire
+4662,Pierre Martin Sancerre Les Monts Damnés 2018,20.8,0.0,0.0,-0.42075201278790075,ordinaire
+4664,La Cotelleraie Saint-Nicolas-de-Bourgueil Le Vau Jaumier 2016,16.4,0.0,0.0,-0.5790764056270137,ordinaire
+4665,Vincent Carême Vouvray Sec 2018,14.4,2.0,28.8,-0.6510420387357013,ordinaire
+4666,Vincent Carême Vouvray Moelleux 2015,21.0,0.0,0.0,-0.413555449477032,ordinaire
+4668,Xavier Frissant Touraine Amboise L'Orée des Frênes 2015,12.3,3.0,36.9,-0.7266059534998233,ordinaire
+4669,Domaine Pellé Menetou Salon Blanc Le Carroir 2018,20.2,1.0,20.2,-0.44234170272050705,ordinaire
+4670,Domaine Pellé Menetou Salon Blanc Morogues 2018,17.0,2.0,34.0,-0.5574867156944073,ordinaire
+4671,Domaine Pellé Menetou Salon Rouge Les Cris 2015,21.9,0.0,0.0,-0.3811709145781226,ordinaire
+4672,Domaine Pellé Menetou Salon Rouge Morogues 2017,17.8,0.0,0.0,-0.5287004624509322,ordinaire
+4673,Domaine Pellé Sancerre Rouge La Croix Au Garde 2017,19.8,0.0,0.0,-0.4567348293422446,ordinaire
+4674,Domaine Pellé Sancerre Blanc La Croix Au Garde 2018,19.0,7.0,133.0,-0.48552108258571963,ordinaire
+4675,Domaine Rotier Gaillac Blanc Sec Renaissance 2015,10.7,0.0,0.0,-0.7841784599867734,ordinaire
+4676,Domaine Rotier Gaillac Blanc Doux Les Gravels 2016,12.9,0.0,0.0,-0.705016263567217,ordinaire
+4677,Domaine Rotier Gaillac Rouge Les Gravels 2016,9.5,1.0,9.5,-0.827357839851986,ordinaire
+4678,Domaine Rotier Gaillac Rouge L'Ame 2016,29.8,0.0,0.0,-0.0969066637988063,ordinaire
+4679,Domaine Rotier Gaillac Rouge Renaissance 2016,13.2,0.0,0.0,-0.6942214186009138,ordinaire
+4680,Domaine de Joy Côtes de Gascogne Envie de Joy 2018,6.3,2.0,12.6,-0.9425028528258862,ordinaire
+4681,Domaine de Joy Côtes de Gascogne Blanc Moelleux Saint-André 2018,7.1,12.0,85.2,-0.9137165995824111,ordinaire
+4682,Château Plaisance Fronton Rouge 2017,9.1,6.0,54.6,-0.8417509664737235,ordinaire
+4683,Château Plaisance Fronton Rosé 2019,9.1,1.0,9.1,-0.8417509664737235,ordinaire
+4684,Château Plaisance Fronton To Co Que Cal 2015,18.1,3.0,54.3,-0.517905617484629,ordinaire
+4686,Cosse Maisonneuve Cahors Solis 2018,14.0,2.0,28.0,-0.6654351653574387,ordinaire
+4687,Cosse-Maisonneuve Cahors Le Sid 2014,30.1,0.0,0.0,-0.08611181883250313,ordinaire
+4689,Domaine Plageoles Côtes du Tarn Blanc Sec Ondenc,12.8,1.0,12.8,-0.7086145452226513,ordinaire
+4690,Domaine Plageoles Vin de France Contre-Pied 2016,12.8,0.0,0.0,-0.7086145452226513,ordinaire
+4703,Albert Mann Crémant d'Alsace Extra Brut 2017,19.8,7.0,138.6,-0.4567348293422446,ordinaire
+4704,Albert Mann Gewurztraminer 2017,18.2,3.0,54.6,-0.5143073358291947,ordinaire
+4705,Albert Mann Gewurztraminer Grand Cru Steingrubler 2016,31.6,8.0,252.8,-0.032137594000987396,ordinaire
+4706,Albert Mann Muscat 2018,16.8,32.0,537.6,-0.564683279005276,ordinaire
+4707,Albert Mann Pinot Gris Cuvée Albert 2017,22.8,13.0,296.4,-0.34878637967921305,ordinaire
+4708,Albert Mann Pinot Gris Grand Cru Furstentum 2016,32.6,8.0,260.8,0.003845222553356432,ordinaire
+4709,Albert Mann Pinot Gris Vendanges Tardives Altenbourg 2011,44.0,0.0,0.0,0.41404933127287596,ordinaire
+4711,Albert Mann Riesling Grand Cru Schlossberg 2018,55.4,1.0,55.4,0.8242534399923955,ordinaire
+4712,Domaine Schoenheitz Crémant d'Alsace Mémoire de Granit Extra Brut,15.8,1.0,15.8,-0.6006660955596198,ordinaire
+4713,Domaine Schoenheitz Gewurztraminer Lisenberg 2015,18.4,12.0,220.8,-0.507110772518326,ordinaire
+4714,Domaine Schoenheitz Muscat 2017,13.3,3.0,39.9,-0.6906231369454794,ordinaire
+4715,Domaine Schoenheitz Pinot Blanc Val Saint Grégoire 2017,11.1,0.0,0.0,-0.7697853333650359,ordinaire
+4716,Domaine Schoenheitz Pinot Gris Herrenreben 2017,18.6,0.0,0.0,-0.4999142092074571,ordinaire
+4717,Domaine Schoenheitz Pinot Noir Herrenreben 2017,23.4,6.0,140.4,-0.3271966897466069,ordinaire
+4718,Domaine Schoenheitz Pinot Noir Val Saint Grégoire 2017,18.2,0.0,0.0,-0.5143073358291947,ordinaire
+4719,Domaine Schoenheitz Pinot Noir Tradition 2019,12.5,15.0,187.5,-0.7194093901889544,ordinaire
+4720,Domaine Schoenheitz Riesling Herrenreben 2018,15.9,15.0,238.5,-0.5970678139041855,ordinaire
+4722,François Baur Pinot Gris Herrenweg de Turckheim 2018,13.7,1.0,13.7,-0.676230010323742,ordinaire
+4723,François Baur Pinot Noir Sang Du Dragon 2017,29.0,3.0,87.0,-0.1256929170422814,ordinaire
+4725,François Baur Riesling Grand Cru Brand Clos De La Treille 2017,23.4,0.0,0.0,-0.3271966897466069,ordinaire
+4726,François Baur Pinot Noir Schlittweg 2017,12.7,4.0,50.8,-0.7122128268780857,ordinaire
+4727,Paul Ginglinger Riesling Grand Cru Pfersigberg 2018,26.0,2.0,52.0,-0.23364136670531285,ordinaire
+4728,Maurice Schoech Gewurztraminer Vendanges Tardives 2017,29.5,2.0,59.0,-0.10770150876510948,ordinaire
+4729,Emile Boeckel Crémant Brut Blanc de Blancs,8.6,38.0,326.8,-0.8597423747508953,ordinaire
+4730,Domaine Muré Crémant d'Alsace Cuvée Prestige,14.3,0.0,0.0,-0.6546403203911356,ordinaire
+4731,Domaine Muré Crémant d'Alsace Rosé,22.0,18.0,396.0,-0.37757263292268817,ordinaire
+4733,Camin Larredya Jurançon Sec La Part Davant 2018,16.8,0.0,0.0,-0.564683279005276,ordinaire
+4734,Camin Larredya Jurançon Moelleux Costat Darrer 2018,15.3,1.0,15.3,-0.6186575038367917,ordinaire
+4739,Jean-Paul Brun Beaujolais Le Ronsay 2016,7.4,0.0,0.0,-0.902921754616108,ordinaire
+4740,Jean-Paul Brun Beaujolais L'Ancien 2016,9.7,0.0,0.0,-0.8201612765411173,ordinaire
+4748,Jean-Paul Brun Saint-Amour 2017,14.5,0.0,0.0,-0.6474437570802668,ordinaire
+4749,Domaine de Montgilet Anjou Blanc 2016,11.9,0.0,0.0,-0.7409990801215608,ordinaire
+4750,Domaine de Montgilet Anjou Rouge Les Yvonnais 2015,16.4,2.0,32.8,-0.5790764056270137,ordinaire
+4752,Domaine de Montgilet Coteaux de l'Aubance Les Trois Schistes 2016,27.9,0.0,0.0,-0.16527401525205965,ordinaire
+4753,Domaine de Montgilet Coteaux de l'Aubance 2017,12.0,7.0,84.0,-0.7374007984661264,ordinaire
+4755,Domaine de Montgilet Vin de France Grolleau 2019,7.4,0.0,0.0,-0.902921754616108,ordinaire
+4757,Domaine Saint-Nicolas Fiefs Vendéens Blanc Le Haut des Clous 2017,26.5,6.0,159.0,-0.21564995842814094,ordinaire
+4758,Domaine Saint-Nicolas Fiefs Vendéens Rouge Cuvée Jacques 2016,24.3,0.0,0.0,-0.29481215484769735,ordinaire
+4759,Domaine Saint-Nicolas Fiefs Vendéens Rouge Reflets 2018,16.9,0.0,0.0,-0.5610849973498417,ordinaire
+4776,Château de La Liquière Pays d'Hérault Blanc A Mi Chemin 2017,6.8,7.0,47.6,-0.9245114445487143,ordinaire
+4778,Clos du Mont-Olivet Lirac Rosé Farel 2019,13.9,0.0,0.0,-0.6690334470128732,ordinaire
+4779,Clos du Mont-Olivet Vin de France La Sabonite,7.8,18.0,140.4,-0.8885286279943705,ordinaire
+4780,Maurice Schoech Crémant d'Alsace Brut Rosé Bulles de Granite,13.7,1.0,13.7,-0.676230010323742,ordinaire
+4782,Paul Ginglinger Pinot Blanc 2017,9.8,3.0,29.4,-0.8165629948856828,ordinaire
+4783,Maurice Schoech Pinot Gris Vendanges Tardives 2015,29.5,0.0,0.0,-0.10770150876510948,ordinaire
+4784,Maurice Schoech Riesling Vendanges Tardives 2017,28.5,0.0,0.0,-0.1436843253194533,ordinaire
+4785,Maurice Schoech Pinot Auxerrois Vieilles Vignes 2018,10.1,1.0,10.1,-0.8057681499193796,ordinaire
+4786,Maurice Schoech Gewurztraminer 2018,12.1,0.0,0.0,-0.733802516810692,ordinaire
+4788,Maurice Schoech Pinot Gris 2018,12.3,3.0,36.9,-0.7266059534998233,ordinaire
+4789,Maurice Schoech Pinot Noir 2018,11.1,2.0,22.2,-0.7697853333650359,ordinaire
+4790,Maurice Schoech Riesling 2018,11.1,0.0,0.0,-0.7697853333650359,ordinaire
+4791,Maurice Schoech Pinot Noir Pièce de Chêne 2016,13.6,0.0,0.0,-0.6798282919791763,ordinaire
+4792,Maurice Schoech Riesling Grand Cru Kaefferkopf 2018,21.0,19.0,399.0,-0.413555449477032,ordinaire
+4793,Maurice Schoech Pinot Gris Grand Cru Schlossberg 2017,18.7,0.0,0.0,-0.4963159275520228,ordinaire
+4794,Maurice Schoech Riesling Grand Cru Rangen de Thann 2014,41.6,0.0,0.0,0.32769057154245085,ordinaire
+4795,Emile Boeckel Crémant Brut Rosé,12.0,10.0,120.0,-0.7374007984661264,ordinaire
+4797,Domaine Peyre Rose Clos des Cistes 2008,78.0,0.0,0.0,1.637465094120566,ordinaire
+4799,Domaine de la Monardière Vacqueyras Les Deux Monardes 2017,14.9,3.0,44.7,-0.6330506304585294,ordinaire
+4858,Château Turcaud Bordeaux Rosé 2019,6.5,1.0,6.5,-0.9353062895150175,ordinaire
+4860,Philippe Nusswitz Duché d'Uzès Orénia Rosé 2019,8.7,11.0,95.7,-0.856144093095461,ordinaire
+4861,Philippe Nusswitz Duché d'Uzès Orénia Rouge 2017,8.5,29.0,246.5,-0.8633406564063298,ordinaire
+4862,Philippe Nusswitz Duché d'Uzès Orénia Blanc 2018,9.9,12.0,118.8,-0.8129647132302485,ordinaire
+4863,Château Ollieux Romanis Corbières Rosé Classique 2019,8.2,4.0,32.8,-0.874135501372633,ordinaire
+4865,Mourgues du Grès Costières de Nîmes Capitelles Rosé 2018,9.8,13.0,127.4,-0.8165629948856828,ordinaire
+4867,Château De La Selve IGP Coteaux de l'Ardèche Maguelonne Rosé 2019,9.9,1.0,9.9,-0.8129647132302485,ordinaire
+4870,Triennes IGP Méditerranée Rosé 2019,9.3,33.0,306.9,-0.8345544031628547,ordinaire
+4876,Tempier Bandol Rosé 2019,22.8,22.0,501.6,-0.34878637967921305,ordinaire
+4885,Saumaize-Michelin Mâcon Vergisson Sur La Roche 2017,18.7,0.0,0.0,-0.4963159275520228,ordinaire
+4886,Saumaize-Michelin Pouilly-Fuissé Clos sur la Roche 2018,28.4,5.0,142.0,-0.14728260697488774,ordinaire
+4888,Saumaize-Michelin Pouilly-Fuissé Les Ronchevats 2018,27.9,0.0,0.0,-0.16527401525205965,ordinaire
+4889,Saumaize-Michelin Pouilly-Fuissé Vignes Blanches 2018,25.3,0.0,0.0,-0.25882933829335353,ordinaire
+4890,Saumaize-Michelin Saint-Véran 2018,17.0,6.0,102.0,-0.5574867156944073,ordinaire
+4891,Jacqueson Rully Blanc 1er Cru La Pucelle 2018,27.9,36.0,1004.4,-0.16527401525205965,ordinaire
+4892,Jacqueson Rully Rouge Les Chaponnières 2018,20.1,3.0,60.3,-0.4459399843759414,ordinaire
+4893,Jacqueson Rully Rouge 1er Cru Les Cloux 2018,27.9,3.0,83.7,-0.16527401525205965,ordinaire
+4899,Domaine Brintet Mercurey Blanc Vieilles Vignes 2018,21.2,9.0,190.8,-0.4063588861661632,ordinaire
+4900,Domaine Brintet Mercurey Rouge Vieilles Vignes 2018,20.8,1.0,20.8,-0.42075201278790075,ordinaire
+4901,Domaine Des Croix Beaune 1er Cru Les Cent Vignes 2017,41.0,0.0,0.0,0.3061008816098445,ordinaire
+4902,Domaine Des Croix Savigny-Lès-Beaune 1er Cru Les Peuillets 2015,46.0,0.0,0.0,0.4860149643815636,ordinaire
+4907,Alphonse Mellot Coteaux Charitois Rouge Les Pénitents 2015,22.9,0.0,0.0,-0.34518809802377876,ordinaire
+4908,Alphonse Mellot Sancerre Blanc Edmond 2016,53.2,4.0,212.8,0.7450912435728393,ordinaire
+4909,Antoine-Marie Arena Vin de France Bianco Gentile 2018,25.9,0.0,0.0,-0.2372396483607473,ordinaire
+4910,Antoine-Marie Arena Vin de France Rouge San Giovanni 2017,17.3,4.0,69.2,-0.5466918707281041,ordinaire
+4912,Jean-Baptiste Arena Patrimonio Rouge Grotte Di Sole 2018,25.9,6.0,155.4,-0.2372396483607473,ordinaire
+4913,Jean-Batiste Arena Muscat du Cap Corse 2015,28.0,0.0,0.0,-0.1616757335966252,ordinaire
+4914,Antoine-Marie Arena Patrimonio Hauts de Carco 2018,25.9,2.0,51.8,-0.2372396483607473,ordinaire
+4915,Jean-Baptiste Arena Patrimonio Blanc Morta Maio,25.9,8.0,207.2,-0.2372396483607473,ordinaire
+4918,Alain Graillot Crozes-Hermitage Rouge La Guiraude 2016,37.2,24.0,892.8,0.1693661787033381,ordinaire
+4919,Alain Graillot Crozes-Hermitage Rouge 2017,24.4,6.0,146.4,-0.29121387319226305,ordinaire
+4920,Alain Graillot Crozes-Hermitage Blanc 2018,24.4,10.0,244.0,-0.29121387319226305,ordinaire
+4923,Cave de Castelmaure Corbières Rouge Vigneron 2018,7.0,10.0,70.0,-0.9173148812378455,ordinaire
+4924,Cave de Castelmaure Corbières Rouge Grande Cuvée 2017,12.8,0.0,0.0,-0.7086145452226513,ordinaire
+4925,Cave de Castelmaure Corbières Rouge N°3 2017,23.2,12.0,278.4,-0.3343932530574756,ordinaire
+4926,Domaine La Croix Belle Côtes de Thongue Blanc Champ des Lys 2018,7.9,0.0,0.0,-0.8849303463389362,ordinaire
+4927,Domaine La Croix Belle Côtes de Thongue Rouge La Caringole 2018,6.5,4.0,26.0,-0.9353062895150175,ordinaire
+4928,Domaine La Croix Belle Côtes de Thongue Rouge Le Champ du Coq 2016,7.9,5.0,39.5,-0.8849303463389362,ordinaire
+4929,Domaine La Croix Belle Côtes de Thongue Rouge N°7 2017,16.7,2.0,33.4,-0.5682815606607104,ordinaire
+4930,Domaine La Croix Belle Côtes de Thongue Blanc N°7 2018,17.5,5.0,87.5,-0.5394953074172354,ordinaire
+4931,Marcel Richaud Cairanne Rouge L'Ebrescade 2017,27.8,0.0,0.0,-0.16887229690749395,ordinaire
+4932,Marcel Richaud Cairanne Rouge Les Estrambords 2011,25.7,4.0,102.8,-0.24443621167161603,ordinaire
+4933,Marcel Richaud Cairanne Rouge 2018,18.4,0.0,0.0,-0.507110772518326,ordinaire
+4934,Marcel Richaud Rasteau Rouge 2017,22.2,2.0,44.4,-0.3703760696118194,ordinaire
+4936,Domaine Rouge Garance Côtes du Rhône Blanc De Garance 2018,11.1,11.0,122.1,-0.7697853333650359,ordinaire
+4937,Domaine Rouge Garance Côtes du Rhône Feuille de Garance 2019,9.9,4.0,39.6,-0.8129647132302485,ordinaire
+4938,Domaine Rouge Garance Côtes du Rhône Villages Garances 2016,12.5,0.0,0.0,-0.7194093901889544,ordinaire
+4939,Oratoire Saint Martin Cairanne Blanc Réserve des Seigneurs 2018,12.9,0.0,0.0,-0.705016263567217,ordinaire
+4940,Oratoire Saint Martin Cairanne Blanc Haut-Coustias 2017,20.5,2.0,41.0,-0.43154685775420387,ordinaire
+4954,Bon cadeau de 25€,25.0,10.0,250.0,-0.2696241832596567,ordinaire
+4962,Château Turcaud Bordeaux Blanc Cuvée Majeure 2018,11.3,14.0,158.2,-0.762588770054167,ordinaire
+4963,Château Turcaud Bordeaux Rouge 2016,7.0,2.0,14.0,-0.9173148812378455,ordinaire
+4964,Château Turcaud Bordeaux Rouge Cuvée Majeure 2018,12.1,6.0,72.6,-0.733802516810692,ordinaire
+4965,Château Turcaud Entre-Deux-Mers 2019,7.1,26.0,184.6,-0.9137165995824111,ordinaire
+4970,Champagne Larmandier-Bernier Terre de Vertus Premier Cru 2011,49.5,0.0,0.0,0.611954822321767,ordinaire
+4974,Château du Couvent Pomerol 2017,23.0,5.0,115.0,-0.34158981636834435,ordinaire
+4975,Château Cordet Margaux 2013,23.7,4.0,94.8,-0.3164018447803037,ordinaire
+4976,Château Lafont Menaut Pessac-Leognan Rouge 2017,16.45,4.0,65.8,-0.5772772647992964,ordinaire
+4977,Château Lafont Menaut Pessac-Leognan Blanc 2017,16.3,3.0,48.9,-0.582674687282448,ordinaire
+4978,Château Dutruch Grand Poujeaux Moulis 2016,18.5,0.0,0.0,-0.5035124908628915,ordinaire
+4980,Château La Tour l'Aspic Pauillac 2014,26.5,0.0,0.0,-0.21564995842814094,ordinaire
+4994,Domaine Peyre Rose Syrah Léone 2008,78.0,0.0,0.0,1.637465094120566,ordinaire
+4995,Domaine Peyre Rose Oro Blanc 2002,78.0,0.0,0.0,1.637465094120566,ordinaire
+4996,Domaine Peyre Rose Marlène N°3 2008,78.0,0.0,0.0,1.637465094120566,ordinaire
+5000,David Duband Côtes de Nuits Villages 2017,27.3,6.0,163.8,-0.18686370518466586,ordinaire
+5002,David Duband Morey-Saint-Denis 1er Cru Les Broc 2016,64.9,0.0,0.0,1.1660901972586621,ordinaire
+5003,David Duband Morey-Saint-Denis 2017,48.7,0.0,0.0,0.5831685690782921,ordinaire
+5004,David Duband Vosne Romanée 2017,59.4,2.0,118.8,0.9681847062097708,ordinaire
+5006,David Duband Nuits-Saint-Georges 2017,48.7,0.0,0.0,0.5831685690782921,ordinaire
+5010,Domaine des Comtes Lafon Monthélie 1er Cru Les Duresses 2017,55.6,0.0,0.0,0.8314500033032644,ordinaire
+5016,Château Tour Des Gendres Bergerac Blanc Cuvée Des Conti 2017,9.3,3.0,27.9,-0.8345544031628547,ordinaire
+5019,Château Tour Des Gendres Bergerac Blanc Moulin Des Dames 2016,19.8,0.0,0.0,-0.4567348293422446,ordinaire
+5024,Champagne Agrapart &amp; Fils Les 7 Crus Brut Blanc de Blancs,45.0,0.0,0.0,0.4500321478272198,ordinaire
+5026,Champagne Agrapart &amp; Fils Minéral Extra Brut Blanc de Blancs Grand Cru 2012,86.8,0.0,0.0,1.9541138797987916,ordinaire
+5027,Champagne Agrapart &amp; Fils Terroirs Brut Blanc de Blancs Grand Cru,62.1,0.0,0.0,1.0653383109064993,ordinaire
+5047,Champagne Petit Lebrun &amp; Fils Blanc de Blancs Grand Cru,22.5,13.0,292.5,-0.35958122464551623,ordinaire
+5056,Domaine de Montgilet Anjou Rouge 2016,7.5,1.0,7.5,-0.8993234729606736,ordinaire
+5061,Lucien Boillot Gevrey Chambertin Les Evocelles 2017,52.6,0.0,0.0,0.7235015536402329,ordinaire
+5062,Lucien Boillot Gevrey Chambertin 2017,45.0,2.0,90.0,0.4500321478272198,ordinaire
+5063,Lucien Boillot Pommard 1er Cru Les Croix Noires 2017,67.0,0.0,0.0,1.241654112022784,ordinaire
+5067,Albert Mann Pinot Noir Grand H 2017,59.9,16.0,958.4,0.9861761144869428,ordinaire
+5068,Albert Mann Pinot Noir Grand P 2017,59.9,0.0,0.0,0.9861761144869428,ordinaire
+5069,Albert Mann Pinot Noir Les Saintes Claires 2017,65.0,0.0,0.0,1.1696884789140962,ordinaire
+5375,David-Beaupère Juliénas Les Trois Verres 2018,15.2,1.0,15.2,-0.6222557854922262,ordinaire
+5377,Argentine Alamos Catena Malbec 2017,19.0,0.0,0.0,-0.48552108258571963,ordinaire
+5379,Argentine Mendoza Alamos Torrontes 2017,11.1,0.0,0.0,-0.7697853333650359,ordinaire
+5380,Nouvelle-Zélande Marlborough Momo Sauvignon Blanc 2018,18.0,0.0,0.0,-0.5215038991400635,ordinaire
+5382,Nouvelle-Zélande Marlborough Momo Pinot Noir 2016,22.8,0.0,0.0,-0.34878637967921305,ordinaire
+5383,Nouvelle-Zélande Marlborough Kim Crawford Sauvignon Blanc 2015,19.5,0.0,0.0,-0.46752967430854775,ordinaire
+5384,Liban Vallée de la Békaa Château Marsyas 2012,28.8,0.0,0.0,-0.13288948035315012,ordinaire
+5389,Australie Maverick Breechens Blend 2012,16.1,0.0,0.0,-0.5898712505933167,ordinaire
+5391,Australie Maverick Trial Hill Riesling 2010,24.2,1.0,24.2,-0.29841043650313176,ordinaire
+5393,Australie Harkham Wines Old Vines 2011,35.3,0.0,0.0,0.1009988272500846,ordinaire
+5394,Chili Valdivieso Merlot 2017,10.7,0.0,0.0,-0.7841784599867734,ordinaire
+5395,Chili Errazuriz Cabernet Sauvignon 2016,12.7,0.0,0.0,-0.7122128268780857,ordinaire
+5396,Chili De Martino Gallardia Cinsault 2017,17.1,0.0,0.0,-0.5538884340389728,ordinaire
+5397,Chili De Martino Viejas Tinajas Cinsault 2013,24.0,0.0,0.0,-0.3056069998140005,ordinaire
+5398,Chili Montsecano (Ostertag) Pinot Noir 2013,39.0,1.0,39.0,0.23413524850115686,ordinaire
+5439,La Préceptorie Maury Sec Rouge Copain Comme Cochon 2018,13.2,18.0,237.6,-0.6942214186009138,ordinaire
+5443,La Rectorie Banyuls Léon Parcé 2016,23.6,5.0,118.0,-0.320000126435738,ordinaire
+5444,La Préceptorie Maury Rouge Cuvée Aurélie 2017,15.5,1.0,15.5,-0.611460940525923,ordinaire
+5445,La Préceptorie Maury Blanc 2015,16.3,0.0,0.0,-0.582674687282448,ordinaire
+5446,Parcé Frères Banyuls Rimage 2018,16.2,0.0,0.0,-0.5862729689378824,ordinaire
+5448,Parcé Frères Côtes du Roussillon Villages Hommage à Fernand 2017,7.2,0.0,0.0,-0.9101183179269768,ordinaire
+5465,Clos du Mont-Olivet Châteauneuf-du-Pape 2007,54.8,3.0,164.4,0.8026637500597892,ordinaire
+5474,Domaine Saint-Nicolas Fiefs Vendéens Rouge La Grande Pièce 2013,42.0,4.0,168.0,0.3420836981641883,ordinaire
+5477,Domaine Pellé Menetou Salon Blanc Les Vignes de Ratier 2018,19.8,4.0,79.2,-0.4567348293422446,ordinaire
+5479,Domaine Bulliat Beaujolais Blanc 2019,10.2,3.0,30.6,-0.8021698682639453,ordinaire
+5480,Domaine Bulliat Chiroubles Cuvée Félix 2019,10.4,1.0,10.4,-0.7949733049530766,ordinaire
+5481,Domaine Bulliat Moulin-à-Vent 2017,11.5,0.0,0.0,-0.7553922067432983,ordinaire
+5483,David-Beaupère Juliénas La Bottière Vieilles Vignes 2018,17.9,0.0,0.0,-0.5251021807954979,ordinaire
+5484,David-Beaupère Juliénas Vayolette 2017,21.6,1.0,21.6,-0.39196575954442564,ordinaire
+5485,Decelle-Villa Savigny-Lès-Beaune Blanc 2018,33.4,3.0,100.2,0.03263147579683139,ordinaire
+5486,Decelle-Villa Meursault 2018,49.5,9.0,445.5,0.611954822321767,ordinaire
+5487,Decelle-Villa Nuits-Saint-Georges Rouge 2016,43.5,3.0,130.5,0.3960579229957041,ordinaire
+5488,Decelle-Villa Beaune Rouge 2015,43.5,0.0,0.0,0.3960579229957041,ordinaire
+5491,Marc Colin Et Fils Santenay Rouge 2017,26.5,0.0,0.0,-0.21564995842814094,ordinaire
+5504,Château de la Selve Coteaux de l'Ardèche Blanc Saint-Régis Blanc 2019,13.8,3.0,41.4,-0.6726317286683074,ordinaire
+5506,Château de la Selve Coteaux de l'Ardèche Rouge Serre de Berty 2014,18.2,0.0,0.0,-0.5143073358291947,ordinaire
+5519,Domaine Chambeyron Côtes du Rhône 2017,12.9,22.0,283.8,-0.705016263567217,ordinaire
+5520,Domaine Chambeyron Côte Rôtie La Chavarine 2017,38.6,2.0,77.2,0.21974212187941938,ordinaire
+5522,Domaine Chambeyron Côte Rôtie L'Angéline 2017,48.4,1.0,48.4,0.5723737241119887,ordinaire
+5523,Domaine Chambeyron Côte Rôtie Lancement 2017,60.4,1.0,60.4,1.0041675227641147,ordinaire
+5524,Domaine Chambeyron Condrieu Vernon 2018,38.6,1.0,38.6,0.21974212187941938,ordinaire
+5525,Domaine Chambeyron Vin de Pays des Collines Rhodaniennes Viognier 2016,12.0,0.0,0.0,-0.7374007984661264,ordinaire
+5544,Marc Colin Et Fils Chassagne-Montrachet Blanc Les Vide-Bourses 1er Cru 2016,61.6,0.0,0.0,1.0473469026293274,ordinaire
+5545,Marc Colin Et Fils Chassagne-Montrachet Blanc Les Caillerets 1er Cru 2016,65.9,7.0,461.3,1.202073013813006,ordinaire
+5546,Thierry Germain Saumur-Champigny Cuvée Domaine 2018,15.2,6.0,91.2,-0.6222557854922262,ordinaire
+5547,Thierry Germain Saumur-Champigny Terres Chaudes 2017,24.6,1.0,24.6,-0.2840173098813942,ordinaire
+5548,Thierry Germain Saumur-Champigny Outre Terre 2017,48.8,0.0,0.0,0.5867668507337263,ordinaire
+5550,Thierry Germain Saumur-Champigny La Marginale 2017,34.3,0.0,0.0,0.06501601069574078,ordinaire
+5551,Thierry Germain Saumur-Champigny Franc De Pied 2017,36.3,0.0,0.0,0.13698164380442843,ordinaire
+5552,Thierry Germain Saumur Blanc Clos Roman 2016,57.7,0.0,0.0,0.9070139180673865,ordinaire
+5554,Thierry Germain Saumur-Champigny Clos de l'Echelier 2017,38.0,0.0,0.0,0.19815243194681303,ordinaire
+5561,Tempier Bandol Migoua 2017,58.0,0.0,0.0,0.9178087630336895,ordinaire
+5563,Tempier Bandol Tourtine 2017,58.0,0.0,0.0,0.9178087630336895,ordinaire
+5564,Tempier Bandol Rouge 2017,30.8,3.0,92.4,-0.06092384724446248,ordinaire
+5566,Le Pas de l'Escalette Terrasses du Larzac Le Grand Pas 2018,27.5,0.0,0.0,-0.17966714187379712,ordinaire
+5573,Domaine Huet Vouvray Le Clos du Bourg Demi-Sec 2017,34.7,0.0,0.0,0.07940913731747852,ordinaire
+5574,Domaine Huet Vouvray Le Mont Moelleux Première Trie 2008,59.6,0.0,0.0,0.9753812695206397,ordinaire
+5580,Lucien Boillot Puligny-Montrachet 1er Cru Les Perrières 2016,83.7,0.0,0.0,1.8425671484803259,ordinaire
+5608,Domaine Weinbach Gewurztraminer Cuvée Théo 2018,30.5,2.0,61.0,-0.07171869221076566,ordinaire
+5609,Domaine Weinbach Riesling Cuvée Colette 2018,38.6,2.0,77.2,0.21974212187941938,ordinaire
+5610,Domaine Weinbach Pinot Blanc 2017,18.0,0.0,0.0,-0.5215038991400635,ordinaire
+5611,Domaine Weinbach Riesling Grand Cru Schlossberg Cuvée Ste Catherine 2018,63.4,1.0,63.4,1.112115972427146,ordinaire
+5613,Albert Boxler Chasselas 2016,19.2,6.0,115.2,-0.4783245192748509,ordinaire
+5614,Albert Boxler Crémant d'Alsace Brut 2014,19.2,3.0,57.6,-0.4783245192748509,ordinaire
+5615,"Albert Boxler Pinot Gris Grand Cru Sommerberg ""W"" 2016",56.4,0.0,0.0,0.8602362565467394,ordinaire
+5616,"Albert Boxler Pinot Noir ""S"" 2016",38.4,2.0,76.8,0.2125455585685505,ordinaire
+5617,Albert Boxler Pinot Gris Réserve 2016,27.8,3.0,83.4,-0.16887229690749395,ordinaire
+5618,"Albert Boxler Riesling Grand Cru Sommerberg ""D"" 2018",71.3,0.0,0.0,1.3963802232064624,ordinaire
+5619,"Albert Boxler Riesling Grand Cru Sommerberg ""E"" 2018",71.3,0.0,0.0,1.3963802232064624,ordinaire
+5628,Parés Baltà Penedès Hisenda Miret 2013,25.0,0.0,0.0,-0.2696241832596567,ordinaire
+5629,Parés Baltà Cava Brut Nature,10.3,0.0,0.0,-0.7985715866085109,ordinaire
+5630,Parés Baltà Penedès Electio 2013,28.0,1.0,28.0,-0.1616757335966252,ordinaire
+5690,Domaine Hauvette IGP Alpilles Dolia 2012,44.6,0.0,0.0,0.4356390212054823,ordinaire
+5693,Philippe Nusswitz Duché d'Uzès Orénia Blanc Réserve 2018,13.0,11.0,143.0,-0.7014179819117826,ordinaire
+5694,Philippe Nusswitz Duché d'Uzès Orénia Rouge Réserve 2016,12.7,5.0,63.5,-0.7122128268780857,ordinaire
+5695,Philippe Nusswitz IGP Cévènnes Rosé O Pale 2019,6.5,14.0,91.0,-0.9353062895150175,ordinaire
+5696,Planeta Sicilia Etna Bianco 2018,17.5,0.0,0.0,-0.5394953074172354,ordinaire
+5697,Planeta Sicilia Noto Santa Cecilia 2016,29.9,0.0,0.0,-0.093308382143372,ordinaire
+5700,"Gilles Robin Crozes-Hermitage Rouge ""1920"" 2016",44.5,1.0,44.5,0.4320407395500479,ordinaire
+5703,Domaine de l'Ecu Muscadet Taurus 2012,29.4,0.0,0.0,-0.11129979042054391,ordinaire
+5704,Domaine de l'Ecu Muscadet Gneiss 2015,16.9,0.0,0.0,-0.5610849973498417,ordinaire
+5705,Domaine Huet Vouvray Pétillant Brut 2014,19.8,2.0,39.6,-0.4567348293422446,ordinaire
+5706,Domaine des Terres d'Ocre Saint-Pourçain Blanc Instant T 2018,10.3,0.0,0.0,-0.7985715866085109,ordinaire
+5707,Domaine des Terres d'Ocre Saint-Pourçain Rouge Instant T 2015,10.8,10.0,108.0,-0.780580178331339,ordinaire
+5709,Philippe Alliet Chinon Rouge Coteau de Noiré 2016,31.7,0.0,0.0,-0.028539312345553087,ordinaire
+5711,Albert Mann Riesling Cuvée Albert 2017,25.0,5.0,125.0,-0.2696241832596567,ordinaire
+5712,Albert Mann Gewurztraminer Vendanges Tardives Altenbourg 2015,57.6,1.0,57.6,0.9034156364119521,ordinaire
+5715,François Baur Gewurztraminer Herrenweg de Turckheim 2016,13.7,0.0,0.0,-0.676230010323742,ordinaire
+5722,Domaine de l'Hortus Pays de l'Hérault Le Loup Dans La Bergerie 2018,7.1,19.0,134.9,-0.9137165995824111,ordinaire
+5736,Triennes IGP Méditerranée Blanc Sainte Fleur 2018,14.9,5.0,74.5,-0.6330506304585294,ordinaire
+5737,Triennes IGP Méditerranée Rouge Les Auréliens 2016,11.0,9.0,99.0,-0.7733836150204703,ordinaire
+5738,Triennes IGP Méditerranée Rouge Saint Auguste 2016,14.6,11.0,160.6,-0.6438454754248324,ordinaire
+5739,Triennes IGP Méditerranée Rouge Merlot 2016,10.7,1.0,10.7,-0.7841784599867734,ordinaire
+5741,Domaine Clerget Chambolle-Musigny Les Charmes 2015,73.3,0.0,0.0,1.46834585631515,ordinaire
+5742,Domaine Clerget Chambolle-Musigny 2014,42.1,0.0,0.0,0.3456819798196228,ordinaire
+5743,Domaine Clerget Vosne-Romanée Les Violettes 2015,57.0,0.0,0.0,0.8818259464793458,ordinaire
+5747,Thibaud Boudignon Anjou Blanc 2018,24.5,21.0,514.5,-0.2876155915368286,ordinaire
+5753,Château de la Selve Vin de France Petite Selve 2019,10.1,4.0,40.4,-0.8057681499193796,ordinaire
+5756,Huile d'Olive Extra Vierge Planeta Selezione Chef 3L,42.2,4.0,168.8,0.3492802614750572,ordinaire
+5760,Huile d'Olive Extra Vierge Planeta 50cl,13.1,2.0,26.2,-0.6978197002563482,ordinaire
+5761,Huiles d'Olive Extra Vierge Planeta 3x 10cl,19.5,0.0,0.0,-0.46752967430854775,ordinaire
+5764,Parcé Frères Collioure Rouge Petit Gus 2018,12.9,12.0,154.8,-0.705016263567217,ordinaire
+5766,Camille Giroud Auxey-Duresses Blanc 2017,35.6,0.0,0.0,0.1117936722163879,ordinaire
+5768,Camille Giroud Maranges Rouge 1er Cru Le Croix Moines 2016,35.6,1.0,35.6,0.1117936722163879,ordinaire
+5769,Camille Giroud Marsannay Rouge Les Longeroies 2016,33.6,0.0,0.0,0.039828039107700254,ordinaire
+5770,Camille Giroud Santenay Blanc 2017,34.4,4.0,137.6,0.06861429235117522,ordinaire
+5771,Camille Giroud Santenay Rouge 1er Cru Clos Rousseau 2016,38.4,0.0,0.0,0.2125455585685505,ordinaire
+5772,Camille Giroud Santenay Rouge 2016,29.7,1.0,29.7,-0.10050494545424074,ordinaire
+5773,Decelle-Villa Auxey-Duresses Blanc 2017,32.8,3.0,98.4,0.011041785864225044,ordinaire
+5777,Maurel Pays d'Oc Cabernet-Sauvignon 2017,5.7,0.0,0.0,-0.9640925427584925,ordinaire
+5778,Maurel Pays d'Oc Merlot 2018,5.8,24.0,139.2,-0.9604942611030581,ordinaire
+5779,Maurel Pays d'Oc Syrah 2019,5.8,8.0,46.4,-0.9604942611030581,ordinaire
+5794,Château Fonréaud Bordeaux Blanc Le Cygne 2016,21.7,0.0,0.0,-0.38836747788899134,ordinaire
+5795,Château de Chantegrive Graves Blanc Caroline 2016,23.0,0.0,0.0,-0.34158981636834435,ordinaire
+5796,Château Saransot-Dupré Bordeaux Blanc 2016,12.5,0.0,0.0,-0.7194093901889544,ordinaire
+5797,Château Saransot-Dupré Listrac-Médoc 2016,17.2,0.0,0.0,-0.5502901523835385,ordinaire
+5799,Château Carbonnieux Graves Blanc 2017,40.2,0.0,0.0,0.27731462836636955,ordinaire
+5801,Château Monbrison Margaux Bouquet de Monbrison 2012,24.0,0.0,0.0,-0.3056069998140005,ordinaire
+5802,Château Peymartin Saint-Julien 2014,23.8,0.0,0.0,-0.31280356312486923,ordinaire
+5803,Château Tour Haut-Caussan Médoc 2015,17.1,3.0,51.3,-0.5538884340389728,ordinaire
+5804,Château Le Puy Bordeaux Côtes-de-Francs Emilien 2016,25.0,1.0,25.0,-0.2696241832596567,ordinaire
+5806,Château La Croix Meunier Saint-Emilion Grand Cru 2014,17.4,2.0,34.8,-0.5430935890726698,ordinaire
+5807,Château d'Arcole Saint-Emilion Grand Cru 2016,27.3,4.0,109.2,-0.18686370518466586,ordinaire
+5809,Château Tour De Pez Saint-Estèphe Les Hauts de Pez 2016,17.9,0.0,0.0,-0.5251021807954979,ordinaire
+5810,Château Tour De Pez Saint-Estèphe 2017,24.0,0.0,0.0,-0.3056069998140005,ordinaire
+5815,Maison Trimbach Muscat Réserve 2017,16.6,1.0,16.6,-0.5718798423161447,ordinaire
+5816,Maison Trimbach Riesling 2017,16.9,0.0,0.0,-0.5610849973498417,ordinaire
+5817,Maison Trimbach Riesling Grand Cru Geisberg 2012,57.6,0.0,0.0,0.9034156364119521,ordinaire
+5818,Maison Trimbach Riesling Grand Cru Schlossberg 2015,63.5,0.0,0.0,1.1157142540825806,ordinaire
+5819,Maison Trimbach Riesling Cuvée Frédéric Emile 2008,56.0,1.0,56.0,0.8458431299250019,ordinaire
+5820,Maison Trimbach Riesling Cuvée Frédéric Emile 2012,63.5,0.0,0.0,1.1157142540825806,ordinaire
+5826,Agnès Levet Côte Rôtie Améthyste 2017,41.2,4.0,164.8,0.3132974449207134,ordinaire
+5827,Agnès Levet Côte Rôtie Maestria 2017,55.0,3.0,165.0,0.809860313370658,ordinaire
+5829,Agnès Levet Côte Rôtie Péroline 2017,57.0,3.0,171.0,0.8818259464793458,ordinaire
+5890,Saumaize-Michelin Saint-Véran Les Crèches 2018,19.3,0.0,0.0,-0.47472623761941646,ordinaire
+5891,Saumaize-Michelin Viré-Clessé 2018,19.0,1.0,19.0,-0.48552108258571963,ordinaire
+5893,Gilbert Picq Chablis 1er Cru Vaucoupin 2016,26.6,5.0,133.0,-0.2120516767727065,ordinaire
+5894,Thevenet Quintaine Viré-Clessé Emilian Gillet 2017,15.4,5.0,77.0,-0.6150592221813574,ordinaire
+5896,Thevenet Quintaine Viré-Clessé La Bongran 2015,24.7,0.0,0.0,-0.2804190282259599,ordinaire
+5899,Stéphane Tissot Arbois Blanc Les Bruyères 2015,28.1,4.0,112.4,-0.15807745194119077,ordinaire
+5900,Stéphane Tissot Arbois D.D. 2016,18.25,0.0,0.0,-0.5125081950014775,ordinaire
+5902,Stéphane Tissot Arbois Pinot Noir Sous La Tour 2016,35.1,0.0,0.0,0.093802263939216,ordinaire
+5903,Stéphane Tissot Arbois Trousseau Singulier 2017,27.3,0.0,0.0,-0.18686370518466586,ordinaire
+5904,Domaine de Montbourgeau Côtes du Jura Poulsard 2018,18.8,0.0,0.0,-0.4927176458965884,ordinaire
+5905,Domaine de Montbourgeau L'Etoile Vin Jaune 2009,43.9,2.0,87.8,0.41045104961744155,ordinaire
+5906,Domaine de Montbourgeau L'Etoile En Banode 2016,19.8,0.0,0.0,-0.4567348293422446,ordinaire
+5907,Domaine de Montbourgeau Vin de Paille 2013,17.7,0.0,0.0,-0.5322987441063667,ordinaire
+5912,Kingsbarns Distillery Lowland Single Malt Whisky,57.0,0.0,0.0,0.8818259464793458,ordinaire
+5913,Darnley's London Dry Gin Original,36.0,0.0,0.0,0.1261867988381254,ordinaire
+5914,Darnley's London Dry Gin Spiced,36.0,1.0,36.0,0.1261867988381254,ordinaire
+5922,Albert Mann Pinot Noir Clos de la Faille 2017,48.5,17.0,824.5,0.5759720057674232,ordinaire
+5925,Albert Mann Riesling Grand Cru Furstentum 2017,49.5,2.0,99.0,0.611954822321767,ordinaire
+5930,Borie La Vitarèle Languedoc Blanc Le Grand Mayol 2019,14.1,1.0,14.1,-0.6618368837020043,ordinaire
+5932,Cognac Normandin Mercier VFC,59.9,0.0,0.0,0.9861761144869428,ordinaire
+5950,Domaine de Vaccelli AOP Ajaccio Rouge Granit 2016,46.0,5.0,230.0,0.4860149643815636,ordinaire
+5951,Domaine de Vaccelli AOP Ajaccio Rouge Granit 174 2017,74.5,0.0,0.0,1.5115252361803626,ordinaire
+5956,Clos du Prieur Terrasses du Larzac 2018,17.2,0.0,0.0,-0.5502901523835385,ordinaire
+5958,Domaine Labranche Laffont Madiran Tradition 2016,8.7,0.0,0.0,-0.856144093095461,ordinaire
+5959,Domaine Labranche Laffont Madiran Vieilles Vignes 2015,15.4,0.0,0.0,-0.6150592221813574,ordinaire
+5960,Domaine Labranche Laffont Pacherenc du Vic-Bilh Sec 2017,12.7,0.0,0.0,-0.7122128268780857,ordinaire
+5962,Camin Larredya Jurançon Moelleux Au Capcéu 2018,30.0,0.0,0.0,-0.08971010048793757,ordinaire
+5963,Domaine de l'Ancienne Cure Bergerac Blanc Sec L'Abbaye 2016,13.5,0.0,0.0,-0.6834265736346107,ordinaire
+5964,Domaine de l'Ancienne Cure Pécharmant L'Abbaye 2015,16.3,3.0,48.9,-0.582674687282448,ordinaire
+5967,Zind-Humbrecht Gewurztraminer Clos Windsbuhl 2012,56.3,0.0,0.0,0.8566379748913049,ordinaire
+5968,Zind-Humbrecht Pinot Gris Clos Windsbuhl 2013,71.5,0.0,0.0,1.4035767865173312,ordinaire
+5969,Zind-Humbrecht Riesling Clos Windsbuhl 2014,69.0,0.0,0.0,1.3136197451314715,ordinaire
+6035,Zind-Humbrecht Muscat Turckheim 2016,17.9,1.0,17.9,-0.5251021807954979,ordinaire
+6038,I Fabbri Chianti Classico Gran Selezione 2015,48.5,0.0,0.0,0.5759720057674232,ordinaire
+6041,Château de Vaudieu Châteauneuf-du-Pape Amiral G 2015,71.7,0.0,0.0,1.4107733498282,ordinaire
+6042,Domaine La Croix Belle Côtes de Thongue Rosé Les Grillons 2019,8.5,18.0,153.0,-0.8633406564063298,ordinaire
+6047,Château de La Liquière Faugères L'Ampoule 2019,10.9,38.0,414.2,-0.7769818966759047,ordinaire
+6049,Christophe Pichon Saint-Joseph Blanc 2017,21.8,3.0,65.4,-0.3847691962335569,ordinaire
+6050,Christophe Pichon Condrieu 2017,38.5,0.0,0.0,0.21614384022398495,ordinaire
+6070,Borie La Vitarèle Pays d'Hérault Les Cigales 2019,9.3,1.0,9.3,-0.8345544031628547,ordinaire
+6072,Clos du Mont-Olivet Côtes-du-Rhône Blanc 2019,13.6,9.0,122.4,-0.6798282919791763,ordinaire
+6073,Jacqueson Rully Rouge 1er Cru Les Preaux 2018,24.5,0.0,0.0,-0.2876155915368286,ordinaire
+6093,Château de Villeneuve Saumur-Champigny 2017,12.6,1.0,12.6,-0.71581110853352,ordinaire
+6094,Château de Villeneuve Saumur-Champigny Clos de la Bienboire 2018,13.4,0.0,0.0,-0.6870248552900451,ordinaire
+6095,Château de Villeneuve Saumur-Champigny Le Grand Clos 2017,29.8,0.0,0.0,-0.0969066637988063,ordinaire
+6101,Stéphane Tissot Arbois Blanc La Mailloche 2016,36.9,0.0,0.0,0.15857133373703478,ordinaire
+6103,Stéphane Tissot Arbois Trousseau Amphore 2017,40.7,0.0,0.0,0.2953060366435415,ordinaire
+6104,Stéphane Tissot Arbois Blanc Savagnin 2015,33.2,0.0,0.0,0.025434912485962777,ordinaire
+6105,Stéphane Tissot Côtes du Jura Sursis 2017,34.8,7.0,243.6,0.0830074189729127,ordinaire
+6106,Stéphane Tissot Château-Chalon 2011,74.8,0.0,0.0,1.5223200811466657,ordinaire
+6107,Stéphane Tissot Arbois Vin Jaune En Spois 2011,62.4,0.0,0.0,1.0761331558728022,ordinaire
+6108,Gilles Robin Cornas 2016,46.0,0.0,0.0,0.4860149643815636,ordinaire
+6109,Gilles Robin Saint-Joseph Rouge André Péalat 2010,39.2,1.0,39.2,0.24133181181202573,ordinaire
+6127,Moulin de Gassac IGP Pays d'Hérault Rouge Mazet du Levant 2017,10.6,0.0,0.0,-0.7877767416422077,ordinaire
+6128,Moulin de Gassac IGP Pays d'Hérault Blanc Faune 2017,10.6,3.0,31.8,-0.7877767416422077,ordinaire
+6129,Moulin de Gassac IGP Pays d'Hérault Guilhem Blanc 2017,5.2,0.0,0.0,-0.9820839510356645,ordinaire
+6137,Domaine de Vaccelli Ajaccio Blanc Sirocco 2017,46.0,2.0,92.0,0.4860149643815636,ordinaire
+6204,Domaine Giudicelli Muscat du Cap Corse 2016,31.0,7.0,217.0,-0.05372728393359374,ordinaire
+6205,Domaine Giudicelli Vin de France Corail Rouge 2019,20.2,0.0,0.0,-0.44234170272050705,ordinaire
+6206,Domaine Giudicelli Patrimonio Blanc 2019,25.2,41.0,1033.2,-0.26242761994878794,ordinaire
+6207,Domaine Giudicelli Patrimonio Rouge 2016,25.2,37.0,932.4,-0.26242761994878794,ordinaire
+6221,Planeta Sicilia Eruzione 1614 2017,23.5,0.0,0.0,-0.3235984080911724,ordinaire
+6222,Planeta Sicilia Passito di Noto 2016,26.4,0.0,0.0,-0.21924824008357538,ordinaire
+6223,Planeta Sicilia Chardonnay 2017,26.7,6.0,160.2,-0.2084533951172722,ordinaire
+6225,Le Pas de l'Escalette IGP Hérault Ze Cinsault 2017,20.4,4.0,81.6,-0.43514513940963834,ordinaire
+6226,Le Pas de l'Escalette Terrasses du Larzac Le Pas de D. 2017,20.4,0.0,0.0,-0.43514513940963834,ordinaire
+6227,Le Pas de l'Escalette Terrasses du Larzac Les Frieys 2017,40.2,1.0,40.2,0.27731462836636955,ordinaire
+6278,Borie de Maurel Minervois Rouge Esprit d'Automne 2019,9.0,5.0,45.0,-0.8453492481291579,ordinaire
+6279,Borie de Maurel Minervois Rouge Maxime 2003,45.9,0.0,0.0,0.4824166827261292,ordinaire
+6280,Borie de Maurel Minervois Blanc La Belle Aude 2018,10.4,0.0,0.0,-0.7949733049530766,ordinaire
+6299,Lucien Boillot Gevrey Chambertin 1er Cru Les Cherbaudes 2017,78.0,0.0,0.0,1.637465094120566,ordinaire
+6301,Borie La Vitarèle Saint-Chinian Midi Rouge 2015,40.5,0.0,0.0,0.2881094733326726,ordinaire
+6325,Tempier Bandol Blanc 2018,27.9,0.0,0.0,-0.16527401525205965,ordinaire
+6328,Le Pas de l'Escalette IGP Pays d'Hérault Les Clapas Blanc 2018,22.4,0.0,0.0,-0.3631795063009507,ordinaire
+6567,"Decelle-Villa Côte de Nuits Villages ""Aux Montagnes"" 2014",28.4,0.0,0.0,-0.14728260697488774,ordinaire
+6568,Decelle-Villa Chambolle-Musigny 2017,72.0,0.0,0.0,1.4215681947945031,ordinaire
+6569,Decelle-Villa Chorey-Lès-Beaune 2016,29.0,3.0,87.0,-0.1256929170422814,ordinaire
+6570,Decelle-Villa Marsannay Les Longeroies 2015,29.2,0.0,0.0,-0.11849635373141265,ordinaire
+6572,Decelle-Villa Saint-Aubin 1er Cru Sous Roche Dumay 2015,44.0,0.0,0.0,0.41404933127287596,ordinaire
+6573,Marc Colin Et Fils Chassagne-Montrachet 1er Cru Les Champs Gain 2017,68.3,1.0,68.3,1.2884317735434307,ordinaire
+6575,Marc Colin Et Fils Saint-Aubin 1er Cru La Chatenière 2017,41.8,0.0,0.0,0.33488713485331945,ordinaire
+6578,Saumaize-Michelin Pouilly-Fuissé Ampélopsis 2016,40.0,7.0,280.0,0.2701180650555007,ordinaire
+6584,La Préceptorie Côtes du Roussillon Blanc Coume Marie 2018,13.5,0.0,0.0,-0.6834265736346107,ordinaire
+6585,La Préceptorie Côtes du Roussillon Blanc Terres Nouvelles 2018,19.0,0.0,0.0,-0.48552108258571963,ordinaire
+6592,Domaine de la Monardière Vacqueyras Blanc Galéjade 2018,24.4,0.0,0.0,-0.29121387319226305,ordinaire
+6615,Clos du Mont-Olivet Châteauneuf-du-Pape 2018,32.8,0.0,0.0,0.011041785864225044,ordinaire
+6616,Clos du Mont-Olivet Lirac Rouge 2017,15.4,1.0,15.4,-0.6150592221813574,ordinaire
+6617,Clos du Mont-Olivet Vins de Pays du Gard Rive Droite 2018,9.9,6.0,59.4,-0.8129647132302485,ordinaire
+6618,Clos du Mont-Olivet Vins de Pays du Gard Confluence 2017,13.5,0.0,0.0,-0.6834265736346107,ordinaire
+6620,Domaine de La Tour Du Bon Bandol Rouge Saint Ferréol 2005,51.0,0.0,0.0,0.6659290471532827,ordinaire
+6621,Thierry Germain Saumur-Champigny La Marginale 2018,35.2,3.0,105.6,0.09740054559465043,ordinaire
+6622,Thierry Germain Saumur-Champigny Les Mémoires 2018,42.2,0.0,0.0,0.3492802614750572,ordinaire
+6626,Weingut Besson-Strasser Zürich Räuschling 2018,33.2,0.0,0.0,0.025434912485962777,ordinaire
+6627,Weingut Besson-Strasser Zürich Fumé 2017,41.8,1.0,41.8,0.33488713485331945,ordinaire
+6628,Weingut Besson-Strasser Zürich Blauer Zweigelt 2016,32.2,0.0,0.0,-0.010547904068381046,ordinaire
+6629,Weingut Besson-Strasser Zürich Pinot Noir Cholfirst 2017,37.7,1.0,37.7,0.18735758698051,ordinaire
+6631,Weingut Besson-Strasser Zürich Pinot Noir Albi 2016,47.2,0.0,0.0,0.5291943442467764,ordinaire
+6632,Weingut Besson-Strasser Zürich Pinot Noir Chlosterberg 2016,52.7,1.0,52.7,0.7270998352956674,ordinaire
+6635,Domaine de la Monardière Vacqueyras Vieilles Vignes 2016,22.4,1.0,22.4,-0.3631795063009507,ordinaire
+6663,Catherine et Claude Maréchal Pommard La Chanière 2017,50.4,0.0,0.0,0.6443393572206764,ordinaire
+6664,Catherine et Claude Maréchal Savigny-Lès-Beaune Rouge 2017,35.6,0.0,0.0,0.1117936722163879,ordinaire
+6665,Domaine Hauvette IGP Alpilles Jaspe 2017,27.7,1.0,27.7,-0.17247057856292838,ordinaire
+6666,Domaine Hauvette IGP Alpilles Dolia 2013,48.5,0.0,0.0,0.5759720057674232,ordinaire
+6738,Emile Boeckel Crémant Chardonnay Extra Brut 2016,15.4,3.0,46.2,-0.6150592221813574,ordinaire
+6751,Château Simone Palette Blanc 2017,46.5,0.0,0.0,0.5040063726587355,ordinaire
+6753,Château Simone Palette Rouge 2015,46.5,0.0,0.0,0.5040063726587355,ordinaire
+6884,Domino Romano Ribera del Duero RDR 2015,46.5,0.0,0.0,0.5040063726587355,ordinaire
+6886,Gratavinum Priorat GV5 2011,42.0,0.0,0.0,0.3420836981641883,ordinaire
+6887,Gratavinum Priorat 2?r 2017,21.8,0.0,0.0,-0.3847691962335569,ordinaire
+6920,Château Jean Faure Saint-Emilion Grand Cru 2015,50.5,0.0,0.0,0.6479376388761109,ordinaire
+6926,Château Jean Faure Saint-Emilion Grand Cru 2016,49.9,1.0,49.9,0.6263479489435045,ordinaire
+6928,Le Cèdre de Jean Faure Saint-Emilion 2016,19.0,2.0,38.0,-0.48552108258571963,ordinaire
+6930,Mouthes Le Bihan Côtes de Duras L'Aimé Chai 2015,8.4,5.0,42.0,-0.8669389380617643,ordinaire
+7023,Camin Larredya Jurançon Sec La Virada 2018,27.5,0.0,0.0,-0.17966714187379712,ordinaire
+7025,Domaine Jamet Côte Rôtie Fructus Voluptas 2018,69.0,0.0,0.0,1.3136197451314715,ordinaire
+7247,Clos du Mont-Olivet Châteauneuf-du-Pape 2007,54.8,0.0,0.0,0.8026637500597892,ordinaire
+7338,Domaine Saint-Nicolas Vin de France Blanc Les Clous 2019,16.3,0.0,0.0,-0.582674687282448,ordinaire

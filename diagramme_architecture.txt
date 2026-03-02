@@ -1,0 +1,62 @@
+┌─────────────┐   ┌──────────────────┐   ┌─────────────┐
+│  erp.xlsx   │   │  liaison.xlsx    │   │  web.xlsx   │
+└──────┬──────┘   └────────┬─────────┘   └──────┬──────┘
+       │                   │                     │
+       ▼                   │                     ▼
+┌──────────────┐           │            ┌────────────────────┐
+│ T1: Nettoyage│           │            │ T2: Nettoyage WEB  │
+│ ERP          │           │            │ - Suppr. NaN (sku) │
+│ - Dédoubl.   │           │            │ - Dédoublonnage    │
+│              │           │            │ - Sélection colonnes│
+└──────┬───────┘           │            └────────┬───────────┘
+       │                   │                     │
+       ▼                   │                     ▼
+  ✅ Test T1               │                ✅ Test T2
+  - 825 lignes             │                - 714 lignes
+  - 0 doublons             │                - 0 doublons
+  - 0 NaN                  │                - 0 NaN sur sku
+       │                   │                     │
+       ▼                   ▼                     ▼
+       └──────────► ┌──────────────┐ ◄───────────┘
+                    │ T3: Jointure │
+                    │ ERP + LIAISON│
+                    │ + WEB        │
+                    └──────┬───────┘
+                           │
+                           ▼
+                      ✅ Test T3
+                      - 714 lignes
+                      - Cohérence jointure
+                           │
+                           ▼
+                    ┌──────────────┐
+                    │ T4: Calcul   │
+                    │ CA par       │
+                    │ produit +    │
+                    │ CA total     │
+                    └──────┬───────┘
+                           │
+                           ▼
+                      ✅ Test T4
+                      - CA total = 70 568.60€
+                           │
+                           ▼
+                    ┌──────────────┐
+                    │ T5: Z-score  │
+                    │ Classif.     │
+                    │ premium /    │
+                    │ ordinaire    │
+                    └──────┬───────┘
+                           │
+                           ▼
+                      ✅ Test T5
+                      - 30 vins premium
+                           │
+                ┌──────────┼──────────┐
+                ▼          ▼          ▼
+         ┌──────────┐ ┌────────┐ ┌──────────┐
+         │ Export   │ │ Export │ │ Export   │
+         │ Rapport  │ │ Vins   │ │ Vins     │
+         │ CA .xlsx │ │Premium │ │Ordinaires│
+         │          │ │ .csv   │ │ .csv     │
+         └──────────┘ └────────┘ └──────────┘
